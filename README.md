@@ -43,14 +43,6 @@ pip install -r requirements.txt
 
 Each member has one personal branch named after her. You work only on your own branch for the whole project. Nobody pushes directly to `main`.
 
-| Member | Branch | Task area |
-|--------|--------|-----------|
-| Alaa | `alaa` | (write task here) |
-| Ammna | `ammna` | (write task here) |
-| Janna | `janna` | (write task here) |
-| Basmala | `basmala` | (write task here) |
-| Jory | `jory` | (write task here) |
-| Habiba | `habiba` | (write task here) |
 
 ## Team Workflow
 
