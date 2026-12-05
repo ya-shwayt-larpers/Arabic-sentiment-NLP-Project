@@ -33,11 +33,19 @@ Arabic-sentiment-NLP-Project/
 
 ## Setup
 
-```bash
+## awl mara bs t3mly kda 
 git clone https://github.com/ya-shwayt-larpers/Arabic-sentiment-NLP-Project.git
 cd Arabic-sentiment-NLP-Project
-pip install -r requirements.txt
-```
+git checkout -b your name        # اسمها هي
+git push -u origin your name
+
+## every commit write this in teminal 
+git checkout janna
+git pull origin main           # تسحب آخر تعديلات main جوه branch بتاعها
+# تشتغل في الفولدر بتاعها...
+git add .
+git commit -m "Describe what you did"
+git push
 
 ## Team Workflow
 
