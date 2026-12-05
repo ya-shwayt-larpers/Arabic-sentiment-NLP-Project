@@ -31,30 +31,81 @@ Arabic-sentiment-NLP-Project/
 | `models/` | Saved model weights and tokenizer files | API and evaluation |
 | `reports/` | Final report document, confusion matrix, training curves | Documentation |
 
-## Setup
+## Setup (first time only)
 
-## awl mara bs t3mly kda 
+```bash
 git clone https://github.com/ya-shwayt-larpers/Arabic-sentiment-NLP-Project.git
 cd Arabic-sentiment-NLP-Project
-git checkout -b your name        # اسمها هي
-git push -u origin your name
+pip install -r requirements.txt
+```
 
-## every commit write this in teminal 
-git checkout janna
-git pull origin main           # تسحب آخر تعديلات main جوه branch بتاعها
-# تشتغل في الفولدر بتاعها...
-git add .
-git commit -m "Describe what you did"
-git push
+## Team and Branches
+
+Each member has one personal branch named after her. You work only on your own branch for the whole project. Nobody pushes directly to `main`.
+
+| Member | Branch | Task area |
+|--------|--------|-----------|
+| Alaa | `alaa` | (write task here) |
+| Ammna | `ammna` | (write task here) |
+| Janna | `janna` | (write task here) |
+| Basmala | `basmala` | (write task here) |
+| Jory | `jory` | (write task here) |
+| Habiba | `habiba` | (write task here) |
 
 ## Team Workflow
 
+### 1. Create your branch (first time only)
+
+Replace `yourname` with your branch name from the table above.
+
+```bash
+git checkout -b yourname
+git push -u origin yourname
+```
+
+### 2. Every time you start working
+
+```bash
+git checkout yourname
+git pull origin main
+```
+
+`git pull origin main` brings the latest merged work from the team into your branch. Never skip it, otherwise your branch drifts away from `main` and you will get conflicts.
+
+### 3. Work only inside your own folder and files
+
+Do not edit files that belong to someone else's task.
+
+### 4. Save and push your work
+
+```bash
+git add .
+git commit -m "Short description of what you did"
+git push
+```
+
+### 5. Ask for a merge
+
+When you finish a piece of work, tell the project owner. She opens a Pull Request from your branch to `main`, reviews the changes under Files changed, and merges it. Do not delete your branch after the merge, you will keep using it.
+
+### 6. After your work is merged
+
+```bash
+git checkout yourname
+git pull origin main
+```
+
+## Rules
+
 1. Never push directly to `main`.
-2. Create a branch for your task: `git checkout -b feature/your-task`.
-3. Commit, push the branch, and open a Pull Request.
-4. Another team member reviews and merges.
-5. Large files (models, big datasets) are not committed. Share them through Kaggle or Hugging Face and put the link here.
+2. Always run `git pull origin main` before you start working.
+3. Do not commit large files (trained models, big datasets). Upload them to Kaggle or Hugging Face and put the link in this README.
+4. Notebooks cause conflicts when two people edit the same file. Name your notebooks with your name, for example `02_preprocessing_janna.ipynb`, and do not edit someone else's notebook.
+5. Write clear commit messages that say what changed.
+6. If you get a merge conflict and are not sure what to do, stop and ask before forcing anything.
 
-## Team
 
-- Add member names here
+
+- Dataset: (add link here)
+- Trained model: (add link here)
+- Kaggle notebook: (add link here)
