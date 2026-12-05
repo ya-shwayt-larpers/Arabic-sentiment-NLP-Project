@@ -1,5 +1,4 @@
 # Arabic-sentiment-NLP-Project
-# Arabic Sentiment NLP Project
 
 Arabic sentiment analysis project (Basics of AI Skills course, NLP track). The goal is to classify Arabic text as positive or negative using AraBERT, and to provide a GUI where a user can enter text and see the predicted sentiment.
 
