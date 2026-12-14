@@ -1,0 +1,251 @@
+{
+  "schema_version": 2,
+  "model_name": "TF-IDF + Logistic Regression",
+  "split": "test",
+  "n_samples": 2873,
+  "metrics": {
+    "accuracy": 0.44239470936303515,
+    "macro_precision": 0.4397328145963021,
+    "macro_recall": 0.4434533800579893,
+    "macro_f1": 0.44078176193040386,
+    "weighted_precision": 0.4386810463335768,
+    "weighted_recall": 0.44239470936303515,
+    "weighted_f1": 0.43972359739084527,
+    "mae_stars": 0.8217890706578489,
+    "within_1_star": 0.8109989557953359
+  },
+  "bootstrap_ci_95": {
+    "accuracy": [
+      0.42464323007309435,
+      0.4594587539157675
+    ],
+    "macro_f1": [
+      0.42311663500271296,
+      0.4566752710931836
+    ],
+    "weighted_f1": [
+      0.42178349356986866,
+      0.4565563449379403
+    ],
+    "mae_stars": [
+      0.790462930734424,
+      0.8527671423599026
+    ],
+    "within_1_star": [
+      0.7970762269404803,
+      0.825278454577097
+    ]
+  },
+  "per_class": [
+    {
+      "label": 0,
+      "label_name": "1 star",
+      "precision": 0.6404293381037567,
+      "recall": 0.6347517730496454,
+      "f1": 0.6375779162956368,
+      "support": 564
+    },
+    {
+      "label": 1,
+      "label_name": "2 stars",
+      "precision": 0.40950639853747717,
+      "recall": 0.38956521739130434,
+      "f1": 0.39928698752228164,
+      "support": 575
+    },
+    {
+      "label": 2,
+      "label_name": "3 stars",
+      "precision": 0.3269230769230769,
+      "recall": 0.3235294117647059,
+      "f1": 0.32521739130434785,
+      "support": 578
+    },
+    {
+      "label": 3,
+      "label_name": "4 stars",
+      "precision": 0.3352380952380952,
+      "recall": 0.30344827586206896,
+      "f1": 0.318552036199095,
+      "support": 580
+    },
+    {
+      "label": 4,
+      "label_name": "5 stars",
+      "precision": 0.48656716417910445,
+      "recall": 0.5659722222222222,
+      "f1": 0.5232744783306581,
+      "support": 576
+    }
+  ],
+  "confusion_matrix": [
+    [
+      358,
+      125,
+      34,
+      24,
+      23
+    ],
+    [
+      112,
+      224,
+      126,
+      69,
+      44
+    ],
+    [
+      37,
+      118,
+      187,
+      132,
+      104
+    ],
+    [
+      26,
+      56,
+      149,
+      176,
+      173
+    ],
+    [
+      26,
+      24,
+      76,
+      124,
+      326
+    ]
+  ],
+  "model_size_mb": 9.570779,
+  "n_parameters": 1054500,
+  "train_seconds": 23.9404935836792,
+  "inference_ms_per_review": 0.47530615076635346,
+  "notes": "TF-IDF + Logistic Regression on text_baseline, fitted on train, chosen on validation. Timings: CPU (scikit-learn, whole test file in one call), not comparable with the Colab T4 GPU timings of the Transformers.",
+  "config": {
+    "checkpoint": "TfidfVectorizer + LogisticRegression (scikit-learn)",
+    "text_column": "text_baseline",
+    "feature_set": "word 1-2-gram + char 2-5-gram",
+    "C": 1.0,
+    "tfidf": {
+      "sublinear_tf": "True",
+      "min_df": "2",
+      "lowercase": "False",
+      "token_pattern": "\\S+"
+    },
+    "logistic_regression": {
+      "solver": "lbfgs",
+      "max_iter": "2000",
+      "class_weight": "None",
+      "random_state": "42"
+    },
+    "seed": 42,
+    "fitted_on": "train.csv only",
+    "selection": "validation macro F1 over feature sets x C (results/tuning/TFIDF_LR_validation_grid.csv)",
+    "n_features": 210899,
+    "grid_seconds": 171.1
+  },
+  "val_metrics": {
+    "accuracy": 0.42240779401530965,
+    "macro_precision": 0.4223366745840892,
+    "macro_recall": 0.4231279735938799,
+    "macro_f1": 0.4222269285597364,
+    "weighted_precision": 0.42152478497688567,
+    "weighted_recall": 0.42240779401530965,
+    "weighted_f1": 0.42146056242842966,
+    "mae_stars": 0.8343771746694503,
+    "within_1_star": 0.8176757132915797
+  },
+  "data_checksums": {
+    "train.csv": "c774921a401fd7b275ee112f4ddfd2e81dcf4154ccb4af9fc0ef0c7be0235e2d",
+    "val.csv": "0e25781acbd72780dc1c93a80e053e55ebd7f542040196d455d8acc08bc0f665",
+    "test.csv": "f2bf14255b30cb60a3b7e4e530931d504568d3b56d563ebe9a8bc0d6fb682b74"
+  },
+  "near_duplicate_sensitivity": [
+    {
+      "subset": "full_test (primary)",
+      "threshold": null,
+      "n": 2873,
+      "n_flagged": 0,
+      "accuracy": 0.44239470936303515,
+      "macro_precision": 0.4397328145963021,
+      "macro_recall": 0.4434533800579893,
+      "macro_f1": 0.44078176193040386,
+      "macro_f1_ci_95": [
+        0.42311663500271296,
+        0.4566752710931836
+      ],
+      "delta_macro_f1_vs_full": 0.0
+    },
+    {
+      "subset": "excluded_flagged (cos>=0.80)",
+      "threshold": 0.8,
+      "n": 2848,
+      "n_flagged": 25,
+      "accuracy": 0.44030898876404495,
+      "macro_precision": 0.43835802739056895,
+      "macro_recall": 0.4419586270691468,
+      "macro_f1": 0.4393802659257946,
+      "macro_f1_ci_95": [
+        0.42227770899064315,
+        0.45638825023640184
+      ],
+      "delta_macro_f1_vs_full": -0.0014014960046092595
+    },
+    {
+      "subset": "flagged_only (cos>=0.80)",
+      "threshold": 0.8,
+      "n": 25,
+      "n_flagged": 25,
+      "accuracy": 0.68,
+      "n_flagged_same_label_as_train_twin": 17,
+      "note": "too few reviews for macro metrics"
+    },
+    {
+      "subset": "excluded_flagged (cos>=0.90)",
+      "threshold": 0.9,
+      "n": 2855,
+      "n_flagged": 18,
+      "accuracy": 0.4409807355516637,
+      "macro_precision": 0.4387707662835888,
+      "macro_recall": 0.44230698835155274,
+      "macro_f1": 0.43975526981388474,
+      "macro_f1_ci_95": [
+        0.42215662125309444,
+        0.45529534107181346
+      ],
+      "delta_macro_f1_vs_full": -0.0010264921165191176
+    },
+    {
+      "subset": "flagged_only (cos>=0.90)",
+      "threshold": 0.9,
+      "n": 18,
+      "n_flagged": 18,
+      "accuracy": 0.6666666666666666,
+      "n_flagged_same_label_as_train_twin": 12,
+      "note": "too few reviews for macro metrics"
+    },
+    {
+      "subset": "excluded_flagged (cos>=0.95)",
+      "threshold": 0.95,
+      "n": 2859,
+      "n_flagged": 14,
+      "accuracy": 0.44141308149702696,
+      "macro_precision": 0.4390506104574978,
+      "macro_recall": 0.44259972099295214,
+      "macro_f1": 0.4400367114215629,
+      "macro_f1_ci_95": [
+        0.42216037896741976,
+        0.4569495148802341
+      ],
+      "delta_macro_f1_vs_full": -0.0007450505088409387
+    },
+    {
+      "subset": "flagged_only (cos>=0.95)",
+      "threshold": 0.95,
+      "n": 14,
+      "n_flagged": 14,
+      "accuracy": 0.6428571428571429,
+      "n_flagged_same_label_as_train_twin": 8,
+      "note": "too few reviews for macro metrics"
+    }
+  ]
+}
