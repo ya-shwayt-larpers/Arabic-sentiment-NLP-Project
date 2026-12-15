@@ -1,0 +1,30 @@
+{
+  "model_name": "AraBERT",
+  "checkpoint": "aubmindlab/bert-base-arabertv02",
+  "num_labels": 5,
+  "labels": [
+    "1 star",
+    "2 stars",
+    "3 stars",
+    "4 stars",
+    "5 stars"
+  ],
+  "input_column": "text",
+  "preprocessing": "arabert.ArabertPreprocessor (aubmindlab/bert-base-arabertv02)",
+  "config": {
+    "checkpoint": "aubmindlab/bert-base-arabertv02",
+    "max_len": 384,
+    "learning_rate": 1e-05,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs_max": 5,
+    "best_epoch": 4,
+    "weight_decay": 0.01,
+    "warmup_steps": 315,
+    "seed": 42,
+    "selection_metric": "validation macro F1",
+    "preprocessing": "arabert.ArabertPreprocessor (aubmindlab/bert-base-arabertv02)"
+  },
+  "n_parameters": 135197189,
+  "weights": "not included"
+}

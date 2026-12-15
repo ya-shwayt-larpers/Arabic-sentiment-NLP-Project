@@ -1,0 +1,332 @@
+id,label,label_name,step,reason,group_id,group_size,group_labels,kept_id,text
+6036,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+7196,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+8846,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+11053,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+11740,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+13482,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+14250,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C16b3d938b1,7,"2,3,4",, دلوقتي تقدر تحصل علي نسختك من الكتاب من صفحة ( المكتبة لبيع الكتب) و التوصيل لجميع المحافظات
+6946,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C19498b3524,2,"2,3",, رواية ممتعة
+7604,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C19498b3524,2,"2,3",, رواية ممتعة
+5179,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C287048fad5,2,"2,3",, يستحق القراءه
+9181,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C287048fad5,2,"2,3",, يستحق القراءه
+2468,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,C2ab75fa11a,3,"0,1",, مملة
+12126,0,1 star,2_conflicting_label_group,same_normalized_text_different_labels,C2ab75fa11a,3,"0,1",, مملـــــة
+12738,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,C2ab75fa11a,3,"0,1",, مملة
+5870,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C305b8f8a8e,2,"2,3",, قصصي المفضلة
+9089,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C305b8f8a8e,2,"2,3",, قصصي المفضلة
+8528,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C333aecb56d,2,"3,4",, جميل :)
+11095,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C333aecb56d,2,"3,4",, جميل :)
+5914,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3680c1f7b5,5,"2,3,4",, ممتع
+6755,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3680c1f7b5,5,"2,3,4",, ممتع
+7294,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3680c1f7b5,5,"2,3,4",, ممتع
+10063,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3680c1f7b5,5,"2,3,4",, ممتع
+14329,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3680c1f7b5,5,"2,3,4",, ممتع
+6136,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3a68631913,2,"2,4",, مؤلمة
+10193,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C3a68631913,2,"2,4",, مؤلمة
+7593,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4030ec6760,4,"3,4",, كتاب رائع
+10930,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4030ec6760,4,"3,4",, كتاب رائع
+13650,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4030ec6760,4,"3,4",, كتاب رائع
+14147,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4030ec6760,4,"3,4",, كتاب رائع
+8654,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4bba1d0cc8,4,"3,4",, رائع جدا
+9714,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4bba1d0cc8,4,"3,4",, رائع جدا
+11360,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4bba1d0cc8,4,"3,4",, رائع جدا
+11569,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C4bba1d0cc8,4,"3,4",, رائع جدا
+3738,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,C564fb8523d,2,"1,3",, جميلة.
+8965,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C564fb8523d,2,"1,3",, جميلة.
+9297,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C62933d2b6d,3,"3,4",, رائعة
+11457,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C62933d2b6d,3,"3,4",, رائعة
+13584,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C62933d2b6d,3,"3,4",, رائعة
+7086,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C62fec2ffb5,2,"3,4",, أعجبني كثيرا
+14510,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,C62fec2ffb5,2,"3,4",, أعجبني كثيراً
+6096,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,C7cef889700,2,"2,3",, كتاب ممتع
+9318,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,C7cef889700,2,"2,3",, كتاب ممتع
+8820,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca7158bd416,2,"3,4",, كتاب رائع جدا
+14183,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca7158bd416,2,"3,4",, كتاب رائع جدا
+5050,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca964c696f5,6,"2,4",, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني للاستفسار : 01203374646
+5786,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca964c696f5,6,"2,4",, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني للاستفسار : 01203374646
+10314,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca964c696f5,6,"2,4",, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني للاستفسار : 01203374646
+10385,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca964c696f5,6,"2,4",, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني للاستفسار : 01203374646
+10857,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca964c696f5,6,"2,4",, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني للاستفسار : 01203374646
+14192,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ca964c696f5,6,"2,4",, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني للاستفسار : 01203374646
+7670,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Caa0dd0efea,3,"3,4",, اكثر من رائع
+10139,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Caa0dd0efea,3,"3,4",, اكثر من رائع
+11418,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Caa0dd0efea,3,"3,4",, اكثر من رائع
+8082,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cacb126a5e4,2,"3,4",, ممتع جدا
+11282,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cacb126a5e4,2,"3,4",, ممتع جدا
+6227,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cacd9305a63,2,"2,3",, ممتع :)
+8327,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cacd9305a63,2,"2,3",, ممتع :)
+7608,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+7690,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+8718,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+9281,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+9686,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+9780,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+9912,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+10345,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+10644,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cb332d4d68f,9,"3,4",, رائع
+530,0,1 star,2_conflicting_label_group,same_normalized_text_different_labels,Cc024f808a4,2,"0,1",, هراء
+2467,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cc024f808a4,2,"0,1",, هراء
+5231,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cc3dfd3d36d,2,"2,4",, رواية لطيفة
+11138,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cc3dfd3d36d,2,"2,4",, رواية لطيفة
+3387,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cc990d4ccbe,2,"1,2",, كويس
+6118,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cc990d4ccbe,2,"1,2",, كويس
+853,0,1 star,2_conflicting_label_group,same_normalized_text_different_labels,Cd0fe506e01,3,"0,1",, بايخ
+3115,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd0fe506e01,3,"0,1",, بايخ
+3780,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd0fe506e01,3,"0,1",, بايخ
+6914,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd989693769,3,"1,2",, جميل
+12630,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd989693769,3,"1,2",, جميل
+13253,2,3 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd989693769,3,"1,2",, جميل
+7755,3,4 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd9eee2f02b,2,"3,4",, رواية رائعة
+10242,4,5 stars,2_conflicting_label_group,same_normalized_text_different_labels,Cd9eee2f02b,2,"3,4",, رواية رائعة
+2323,0,1 star,2_conflicting_label_group,same_normalized_text_different_labels,Ce68b3204cd,2,"0,1",," تدور أحداث الرواية في بيت حلبي عريق مسكون باوهام المجد البعيد و تبدأ بالسبعينيات من القرن الماضي قبيل اندلاع المواجهات المسلحة بين حزب البعث و تنظيم الاخوان المسلمين و تغطي ما يقارب 20 سنة مع قفزات لاحداث من الماضي . ثلاث أخوات و ابنة للأخت الرابعة , نرى العالم معهم و بعيونهم و تتشابك الاحداث و الشخصيات و الاماكن حولهن ما أغنى الرواية و جعلها مثيرة للخيال . تمثل كل اخت شريحة مختلفة من المجتمع السوري .أخت اختارت التمسك باهداب التقاليد أحبت شاباً في صباها و لم يحرك مشاعرها احد بعده و اختارت ان تبقى رمز للزمن الجميل وانتهت الرواية و هي عجوز تنام في تابوت في منزل خال لا يسكن فيه الا اشباه البشر بعد أن تخلصت من كل ما يربطها بذاك الزمن , الثانية اختارت زوجها على عجل عاشت كأميرة ثم ما لبثت أن تركت القصور خلفها لتلحق بزوجها في أفغانستان و تتمسك بفكرة الجهاد فانتهت الرواية و هي امرأة جافة اليدين تودع ابن زوجها الروحي و هو محمل جثة هامدة في تابوت مغادر الى افغانستان على متن طائرة بريطانية , و الثالثة اختارت الانحناء للعاصفة التي ضربت كل ثنايا البلد و قررت الزواج من ضابط شريف من الطائفة الأخرى فانتهت و هي تعيش في حقل اخضر فسيح مطل على البحر مع فراشاتها العزيزة و زوجها المحب , و بطلة الرواية التي لا نعرف لها اسماً و التي تشبه خالتها الكبرى ظاهرياً و التي تتنقل من اليقين الى الشك , تنتهي الرواية بعد أن مزقت جواز سفرها و أهدت سجادتها الثمينة لزوجة الطبيب البريطاني و قطعت بذلك كل علاقة مادية لها مع الماضي و أصبحت حرة من دون استعارات أو انتماءات .الرجال في الرواية دوما في الباحة الخلفية للأحداث , يظهرون بمقدار تأثيرهم على البطلات . البيت الذي تدور فيه معظم أحداث الرواية يمثل حلب التي كانت و التي أصبحت , دار واسعة غناء أبدع صاحبها في جعلها متفردة عن ما يجاورها : حيطان مزخرفة و سقوف منحوتة و عتبات نصبت خصيصاً , مرورا باواني الفضة التي لا تغادر الخزانة الا اكراما للضيوف , انتهاء بالباب الخشبي الثقيل , أصبحت فيما بعد دار خاوية بورود يابسة , أصبحت مرتعا للجرذان و جيران يربون الخراف و الدجاج , و الباب الخشبي العتيق استبدل بباب حديدي لا شخصية له . الرواية مكتوبة بطريقة السرد , لا حوار فيها و هذه نقطة تحسب للكاتب براي و تدل على براعته , أضفت على الرواية جمالية خاصة , مربكة بعض الاحيان اذا يتوجب عليك قراءة السطور مجددا لتعرف اين وصلت في الزمان و المكان مع الكاتب , جمالية افستدها كثرة الاحلام و الرؤى التي يحاول الكاتب تحميلها معانٍ مبطنة و تبقى باهتة كرموز مثيرة للشفقة ببدائيتها. أفسدتها أيضاالحشو بمقاطع فاحشة و تلميحات بذيئة تفيض بها الرواية حتى امتلئت بها من دون أن تضيف اي شي للحبكة ! كأن الكاتب لا يملك الشجاعة أو المقدرة على تفريغ أفكاره بغير هذا الثوب الذي اعتاد عليه أغلب الكتاب العرب , لا استطيع مثلاً أن افهم أهمية قصة وصال للرواية ككل . تلميحات جنسية فاضحة تشي بان كاتب الرواية هو مجرد ذكر يحاول ان يرى العالم بعيون انثى فلا يستطيع الا ان يحيط/تحيط نفسها في الحلم بحقول من أكواز الذرة و ترى/يرى في قضم الخس اشارات لها معنى ! بداية الرواية "" نساء يقودهن أعمى "" يرسم بجمالية و شفافية الزمان و المكان و الملامح الرئيسية للأبطال و سيرها الحثيث الى "" فراشات محنطة "" الذي يخبرنا فيه بكثير من الاتقان تفاصيل المأساة , و يهبط المستوى لادنى درجة مع"" رائحة البهار "" ,محض كلمات و اوهام و اجترار للاحداث , و تنتهي في "" السماء تمطر عسلاً "" بفصل كئيب تنهار فيه قيم البطلة التي لم يحملها الكاتب اسما من دون أدنى لمحات أمل . رواية يمكن أن تقرأ لمن يبحث عن قصص و تفاصيل الحياة اليومية للخطوط العريضة التي يعرفها عن تلك المرحلة القاتمة , من دون اعتبارها مرجعية ذات ثقة ! "
+2503,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ce68b3204cd,2,"0,1",," تدور أحداث الرواية في بيت حلبي عريق مسكون باوهام المجد البعيد و تبدأ بالسبعينيات من القرن الماضي قبيل اندلاع المواجهات المسلحة بين حزب البعث و تنظيم الاخوان المسلمين و تغطي ما يقارب 20 سنة مع قفزات لاحداث من الماضي . ثلاث أخوات و ابنة للأخت الرابعة , نرى العالم معهم و بعيونهم و تتشابك الاحداث و الشخصيات و الاماكن حولهن ما أغنى الرواية و جعلها مثيرة للخيال . تمثل كل اخت شريحة مختلفة من المجتمع السوري .أخت اختارت التمسك باهداب التقاليد أحبت شاباً في صباها و لم يحرك مشاعرها احد بعده و اختارت ان تبقى رمز للزمن الجميل وانتهت الرواية و هي عجوز تنام في تابوت في منزل خال لا يسكن فيه الا اشباه البشر بعد أن تخلصت من كل ما يربطها بذاك الزمن , الثانية اختارت زوجها على عجل عاشت كأميرة ثم ما لبثت أن تركت القصور خلفها لتلحق بزوجها في أفغانستان و تتمسك بفكرة الجهاد فانتهت الرواية و هي امرأة جافة اليدين تودع ابن زوجها الروحي و هو محمل جثة هامدة في تابوت مغادر الى افغانستان على متن طائرة بريطانية , و الثالثة اختارت الانحناء للعاصفة التي ضربت كل ثنايا البلد و قررت الزواج من ضابط شريف من الطائفة الأخرى فانتهت و هي تعيش في حقل اخضر فسيح مطل على البحر مع فراشاتها العزيزة و زوجها المحب , و بطلة الرواية التي لا نعرف لها اسماً و التي تشبه خالتها الكبرى ظاهرياً و التي تتنقل من اليقين الى الشك , تنتهي الرواية بعد أن مزقت جواز سفرها و أهدت سجادتها الثمينة لزوجة الطبيب البريطاني و قطعت بذلك كل علاقة مادية لها مع الماضي و أصبحت حرة من دون استعارات أو انتماءات .الرجال في الرواية دوما في الباحة الخلفية للأحداث , يظهرون بمقدار تأثيرهم على البطلات . البيت الذي تدور فيه معظم أحداث الرواية يمثل حلب التي كانت و التي أصبحت , دار واسعة غناء أبدع صاحبها في جعلها متفردة عن ما يجاورها : حيطان مزخرفة و سقوف منحوتة و عتبات نصبت خصيصاً , مرورا باواني الفضة التي لا تغادر الخزانة الا اكراما للضيوف , انتهاء بالباب الخشبي الثقيل , أصبحت فيما بعد دار خاوية بورود يابسة , أصبحت مرتعا للجرذان و جيران يربون الخراف و الدجاج , و الباب الخشبي العتيق استبدل بباب حديدي لا شخصية له . الرواية مكتوبة بطريقة السرد , لا حوار فيها و هذه نقطة تحسب للكاتب براي و تدل على براعته , أضفت على الرواية جمالية خاصة , مربكة بعض الاحيان اذا يتوجب عليك قراءة السطور مجددا لتعرف اين وصلت في الزمان و المكان مع الكاتب , جمالية افستدها كثرة الاحلام و الرؤى التي يحاول الكاتب تحميلها معانٍ مبطنة و تبقى باهتة كرموز مثيرة للشفقة ببدائيتها. أفسدتها أيضاالحشو بمقاطع فاحشة و تلميحات بذيئة تفيض بها الرواية حتى امتلئت بها من دون أن تضيف اي شي للحبكة ! كأن الكاتب لا يملك الشجاعة أو المقدرة على تفريغ أفكاره بغير هذا الثوب الذي اعتاد عليه أغلب الكتاب العرب , لا استطيع مثلاً أن افهم أهمية قصة وصال للرواية ككل . تلميحات جنسية فاضحة تشي بان كاتب الرواية هو مجرد ذكر يحاول ان يرى العالم بعيون انثى فلا يستطيع الا ان يحيط/تحيط نفسها في الحلم بحقول من أكواز الذرة و ترى/يرى في قضم الخس اشارات لها معنى ! بداية الرواية "" نساء يقودهن أعمى "" يرسم بجمالية و شفافية الزمان و المكان و الملامح الرئيسية للأبطال و سيرها الحثيث الى "" فراشات محنطة "" الذي يخبرنا فيه بكثير من الاتقان تفاصيل المأساة , و يهبط المستوى لادنى درجة مع"" رائحة البهار "" ,محض كلمات و اوهام و اجترار للاحداث , و تنتهي في "" السماء تمطر عسلاً "" بفصل كئيب تنهار فيه قيم البطلة التي لم يحملها الكاتب اسما من دون أدنى لمحات أمل . رواية يمكن أن تقرأ لمن يبحث عن قصص و تفاصيل الحياة اليومية للخطوط العريضة التي يعرفها عن تلك المرحلة القاتمة , من دون اعتبارها مرجعية ذات ثقة ! "
+871,0,1 star,2_conflicting_label_group,same_normalized_text_different_labels,Ceab7453640,4,"0,1",, ممل
+4013,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ceab7453640,4,"0,1",, ممل
+4682,1,2 stars,2_conflicting_label_group,same_normalized_text_different_labels,Ceab7453640,4,"0,1",, ممل
+12119,0,1 star,2_conflicting_label_group,same_normalized_text_different_labels,Ceab7453640,4,"0,1",, ممل
+11938,0,1 star,3_duplicate,exact_duplicate_same_label,D027ba6bb1e,2,0,1569, فقط بها معلومات قيمة تستحق البحث عنها والتفكير فيها . اما بخلاف ذلك كرواية دون المستوى . بها سذاجة فى الطرح. تنافس بشدة على لقب اسوأ رواية
+11043,4,5 stars,3_duplicate,exact_duplicate_same_label,D02ba87556b,2,4,10666, رائع بحق لا يسع القارئ إلا أنا يستمر فى القراءة حتى الثمالة احتفظ الكاتب بأسلوبه الشيق الغير معتاد فى كتب التنمية البشرية التى تعتمد كثيرا على الألفاظ و المعانى الصعبة و الغامضة يساعدك الكتاب و الكاتب على فهم من حولك و التعايش معهم فمن حولك ليسواأغبياء كماتظن
+3798,1,2 stars,3_duplicate,exact_duplicate_same_label,D0378289018,2,1,2566, هند؛ امرأة تسافر إلى القارة البعيدة بحثا عن السعادة و الحرية و أملا في تحقيق أحلامها. تمرد و حنين و حيرة ثم في النهاية يأس كلها مشاعر تدور في نفس الكاتبة التي قضت طفولتها في تلك القرية البدوية.
+12189,0,1 star,3_duplicate,exact_duplicate_same_label,D054aa7266e,2,0,1324, كتاب بايخ هايف ملل درجه الاستظراف عاليه و اكيد المراجع المؤلف لم يقرء منها اى شئ لبعدها عن محتوى الكتاب! بعد ما قراءت الكتاب اقتنعت ان كل من هب و دب اصبح مؤلف لغه عاميه خاليه من الادب و اسلوب سوقى لا ينم عن ثقافه
+1586,0,1 star,3_duplicate,exact_duplicate_same_label,D05967a90fa,2,0,1532, ليس بالمستوى المتوقع :(
+1947,0,1 star,3_duplicate,exact_duplicate_same_label,D059efd616d,2,0,444, للأسف قرأتها
+11743,4,5 stars,3_duplicate,exact_duplicate_same_label,D064c685a93,4,4,9464, المكتبة لبيع الكتب : مشروع اجتماعي يقودة شباب هدفه خدمة المجتمع ثقافيا وجعل الكتب متاحة للجميع بعيدا عن التربح لذلك فالبيع باقل سعر للكتب و التوصيل لجميع المحافظات
+14353,4,5 stars,3_duplicate,exact_duplicate_same_label,D064c685a93,4,4,9464, المكتبة لبيع الكتب : مشروع اجتماعي يقودة شباب هدفه خدمة المجتمع ثقافيا وجعل الكتب متاحة للجميع بعيدا عن التربح لذلك فالبيع باقل سعر للكتب و التوصيل لجميع المحافظات
+14664,4,5 stars,3_duplicate,exact_duplicate_same_label,D064c685a93,4,4,9464, المكتبة لبيع الكتب : مشروع اجتماعي يقودة شباب هدفه خدمة المجتمع ثقافيا وجعل الكتب متاحة للجميع بعيدا عن التربح لذلك فالبيع باقل سعر للكتب و التوصيل لجميع المحافظات
+12280,0,1 star,3_duplicate,exact_duplicate_same_label,D06cf1fe1de,2,0,1563, لا اعلم هل يريد الكاتب ايصال فكره هو ام يريد ايصال فكر غربي تماما للقارئ العربي كان من الافضل ان يترجم النصوص التي حشى كتابه بها كاملة ويضعها بين يدينا لا ان يكتب قصة لا معنى لها ورسائل لا تعطي احساس سوى بالملل
+6015,2,3 stars,3_duplicate,exact_duplicate_same_label,D08221cb131,2,2,4967, جميل ومفيد ولكن قد يصيبك الملل خلال قرائته
+1663,0,1 star,3_duplicate,exact_duplicate_same_label,D08bbea9ca1,2,0,480, لم يعجبني اطلاقا! في الحقيقه اصبت بخيبة الامل بعد انتهائي منه. لم اتعود هذا الاسلوب من الدكتور وكانت صدمة بالنسبة لي.
+4128,1,2 stars,3_duplicate,exact_duplicate_same_label,D08c4857dd4,2,1,3907, افلا ينظرون للأبل كيف خلقت منذ زمن مش قصير لم أكمل كتاب في جلسة واحدة ، و الأغرب أنني لم اكف لصفحة عن الضحك . كل القصص كقاعدة صواريخ . عريضة من تحت
+1076,0,1 star,3_duplicate,exact_duplicate_same_label,D096e692c5b,2,0,629, ما خلّصتوش بس خلصت قصتي معاه الكاتب بيرغي والمواضيع متكررة وبايخة .
+11988,0,1 star,3_duplicate,exact_duplicate_same_label,D09bd3e6c07,2,0,921," لا تستحق الوقت الضائع في قراءتها . ! كما صدمني الكاتب , في سقف الكفاية , عاد وصدمني في القندس . مما جعلني أودع أي رواية سعودية , في آخر قائمة قراءاتي . مع الاسف ."
+3382,1,2 stars,3_duplicate,exact_duplicate_same_label,D0b67721e35,2,1,2411, مش عارفة كنت اتوقع ان انتهي الى معنى جيد او قيمة جيده الا انني اشعر انني تهت بلا معنى ربما بعد ايام افهم معنى هذه الرواية الغريبة كل ماعرفه انها تمثيل لابشع ماسيكون عليه العالم في الاعوام القادمة اللهم ارحمنااا برحمتك ياارب العالمين .
+12240,0,1 star,3_duplicate,exact_duplicate_same_label,D0d4a18997b,2,0,12224, معجبنيش خالص
+1849,0,1 star,3_duplicate,exact_duplicate_same_label,D0d56648e42,2,0,1804, لا تعليق . اخيرا
+9148,3,4 stars,3_duplicate,exact_duplicate_same_label,D1123a50807,2,3,8516, ذكرني بطبائع الاستبداد ومصارع الاستعباد ، الاسلوب حتماً مختلف لكن النتيجةواحدة. ستفتح عينيك وعقلك وتستيقظ من غفلتك . النباهة لم يكن بشمول وتفصيل طبائع الاستبداد وعمق دراسةابعاد الاستعباد فيه. استمتعت به :)
+11037,4,5 stars,3_duplicate,exact_duplicate_same_label,D12740df4f6,2,4,9845, كتاب فوق الرائع
+1918,0,1 star,3_duplicate,exact_duplicate_same_label,D136eba67ee,2,0,1606, اسلوب سىء جدا مش علشان مكتوب بالعامية المصرية لأ بالعكس فى كتاب كتير كتبوا وبيكتبوا بالعامية وبيبدعوا لكن الكتاب ده عبارة عن لك كتير على الفاضى فى بديهيات.
+1528,0,1 star,3_duplicate,exact_duplicate_same_label,D15c53708a7,2,0,706, !!! الكتاب فاضي
+1281,0,1 star,3_duplicate,exact_duplicate_same_label,D160d3fc823,2,0,367, سخيفة جدا
+13190,2,3 stars,3_duplicate,exact_duplicate_same_label,D16225a1040,2,2,5367, 3 نجوم من اجل الفكرة لم يعجبني كثيرا في سرداحداث تلك الرواية لكن تبقي الفكره جميلة
+13143,2,3 stars,3_duplicate,exact_duplicate_same_label,D18436e3f04,2,2,5711," ,جميلة, مؤلمة,اسلوب راقى عاب عليها فقط النهاية المفتوحة تركتنى تائهة"
+282,0,1 star,3_duplicate,exact_duplicate_same_label,D1848b21bca,2,0,235, نو معجبنيش زى كتاب ملوش اسم أوهو بيتكلم كتير فى حاجه معينه ومش بتوصل فى الاخر
+12438,1,2 stars,3_duplicate,exact_duplicate_same_label,D1ac00bb5a4,2,1,2917, كتاب جميل وسلس. أولُ ما شدَّني إليه هو عنوآانه ! حقيقة لم أشعر بالملل أثناء قرآءته . أرجو أن تتمتعوا بع مثلي :)
+5828,2,3 stars,3_duplicate,exact_duplicate_same_label,D1b16619829,2,2,5047, الكتاب من الكتب الخفيفة التي تتحدثت عن كفيفي البصر يتحدث فيه الكاتب عن تجربته بمطعم بباريس ولندن وكذلك مع المخترع السعودي مهند المثال المشرف للطموحين ليسوا من المكفوفين فقط وانما من المبصرين ايضا كتاب جميل ، قراءة ممتعة اتمناها للجميع
+12506,1,2 stars,3_duplicate,exact_duplicate_same_label,D1b506a887e,2,1,2694, كتاب خفيف جدا لدرجة إنك قد تتوقف عن القراءة وتتسائل ما جدوى استكماله مجرد استراحة قد تفيد أحيانا النجمتان لأنه غير حالتي المزاجية في بعض اجزائه ولمجهود كاتبه
+1718,0,1 star,3_duplicate,exact_duplicate_same_label,D1c362eb636,2,0,1591, مضيعة للوقت :)
+12284,0,1 star,3_duplicate,exact_duplicate_same_label,D1c83400fc6,2,0,2066, لم يعجبني البتة وكأنه يريد بنا أن نصلي صلاة لم يصليها محمد عليه الصلاة والسلام ولا صحابته الكرام.بدون مبالغة أعتقد أنه بسهولة بإمكانك أن تغير بعض العناوين والأفكار في كتيباته وتحولها إلى أي صلاة دينية روحانية تخطر على بالك.
+2089,0,1 star,3_duplicate,exact_duplicate_same_label,D1d6a219b37,2,0,1448, مقلب السنين
+11876,0,1 star,3_duplicate,exact_duplicate_same_label,D1e1390c9f6,2,0,736, ممل، وفكرة الرواية مستهلكة، لا يشفع له إلا طريقة سرد الرواية بحيث جعل شخصيات الرواية تتحدث للقارئ. خيبة أمل من كتاب سمعت عنه الكثير !
+1989,0,1 star,3_duplicate,exact_duplicate_same_label,D1ff57a6003,2,0,841, مش عارفة بس معجبتنيش ! بس
+1431,0,1 star,3_duplicate,exact_duplicate_same_label,D20b129a20e,2,0,1359, قرأت بعض الصفحات . لا يستحق القرائه
+13033,2,3 stars,3_duplicate,exact_duplicate_same_label,D20f73da2e6,2,2,6387," جرعات من الرومانسية التي تزيد عن الحد ,, الكتاب كويس بس أعتقد في ابتزااال في بعض العبارات بالذات اللي تجرح عباءة الدين :) أعتقد انه كتاب كويس الى حد ما ^_^"
+9807,4,5 stars,3_duplicate,normalized_duplicate_same_label,D2335d11a6e,3,4,9483, رائع :)
+11524,4,5 stars,3_duplicate,normalized_duplicate_same_label,D2335d11a6e,3,4,9483, رائع :)
+4512,1,2 stars,3_duplicate,exact_duplicate_same_label,D254921ba92,2,1,3396, لا أحب تلك النوعية من الكتب الخفيفة التى بدأت الإنتشار مؤخراً بشكل مقلق لكنها كتب مهمة لجذب جمهور من عدم القارئين
+1667,0,1 star,3_duplicate,exact_duplicate_same_label,D275e5cd4ba,2,0,213, فوضى ولخبطة لا فائدة منها على الإطلاق !!
+4599,1,2 stars,3_duplicate,exact_duplicate_same_label,D277df5ab1b,2,1,2440, اختياره لنبينا محمد صلى الله عليه وسلم كالرجل الأول هو ما دعاني لقراءة الكتاب
+2127,0,1 star,3_duplicate,exact_duplicate_same_label,D2829bc13d6,2,0,1081, لماذا أصبح المصريون يكرهون الوظيفة ؟! ازاى تعرف انك اتربيت فى بيت مصري ؟ دول الى عجبوني
+1564,0,1 star,3_duplicate,exact_duplicate_same_label,D282def666b,2,0,1536, لم استطع ان اعرف هدف القصه
+12556,1,2 stars,3_duplicate,exact_duplicate_same_label,D2872feb3aa,2,1,4313, كتاب قصير جدا. يحكي معاناة سلمى، تلك المرأة العربيه في ماشهدته من أحداث وكيف عاشت وتغلغلت في التاريخ وهي على أرض الواقع !! سياسي. جميل.
+1883,0,1 star,3_duplicate,exact_duplicate_same_label,D2bb2d4c505,2,0,220, سيئة جدًا دون المستوى .
+497,0,1 star,3_duplicate,exact_duplicate_same_label,D2d4a106eaf,2,0,270, الحبكة ركيكة
+12500,1,2 stars,3_duplicate,exact_duplicate_same_label,D2d6bd81405,2,1,2482, الكتاب كان أفضل بكثير من المسلسل
+488,0,1 star,3_duplicate,exact_duplicate_same_label,D30957d9550,2,0,358, كوميديا ساخرة عن نظام اسئلة الإمتحانات العقيمة . دمه خفيف
+2327,0,1 star,3_duplicate,exact_duplicate_same_label,D31e846992e,2,0,31, انا حاسه ان في الروايه انو عايز يدخل السياسه في النص و مش عارف انا الصراحة لسه مخلصتهاش و بقلها معايا 3 اسابيع ولسه مخلصتهاش مش عرفالها اذا كانت رومانسيه او سياسه من الاخر حاسه انها نفخ
+3844,1,2 stars,3_duplicate,exact_duplicate_same_label,D338c79413b,2,1,2922, حلوة وبتخلص في قعدة وبتتكلم عن مجتمع حلو اوي ألا وهو الجامعة وطلبة الدراسات العليا مليانة قباحة فمقرفة جدا بس يمكن رواياته بتبيع عشان كده يعني هاتبقى لا اسلوب ولا قباحة تبيع ازاي؟
+4620,1,2 stars,3_duplicate,exact_duplicate_same_label,D340ecfd46f,2,1,4135, بعيداً عن كل البعد عن ما يحتويه النص مما يجرح. إلا أن الجرأة في هذه الروياة هي ما يميزها. أن يستطيع كاتب أن يتجرد من ذاته ويخرج عليها في حلة تمردية صريحة بكل سلبياتها وبكل ما أوتيّ من قوة للسبر في أعماق ذاته السحيقة، موقف يستحق الوقوف عنده. وسيرة ذاتية تحكي قصة كثيرين.
+1700,0,1 star,3_duplicate,exact_duplicate_same_label,D34a5eb14c7,2,0,1141, فيه أسمج؟ ابتداءاً من الخط وانتهاءاً بالنص أحتاج اغسل راسي بعده بشيء من فاروق جويدة
+2044,0,1 star,3_duplicate,exact_duplicate_same_label,D34c3dd49c8,2,0,795, لم تعجبني بالرغم من الضجة التي أثيرت حولها. ربما سبب نجاحها هو إعتمادها بشكل كامل على مواضيع مثيرة وفي نفس الوقت مكبوتة وطرحها بشكل بسيط ومباشر.إن لم نقل فج لم أجد حبكة في الرواية، مجرد سرد.باختصار.لا أنصح بها :)
+10856,4,5 stars,3_duplicate,exact_duplicate_same_label,D354e1df7f7,2,4,10176, اسلوب الكتاب خفيف الظل و فكرته جديدية
+1313,0,1 star,3_duplicate,exact_duplicate_same_label,D3649072ce4,2,0,693, لم تعجبني البتة ولا أعلم السبب الذي دفعني لقراءتها مقرفة لأبعد حد ولا تستحق حتى النجمة الواحدة التي وضعتها لها أصابتني بالغثيان وكرهت نفسي بعدها .
+8678,3,4 stars,3_duplicate,exact_duplicate_same_label,D36d9a4a5fc,2,3,8150, كيف بقدر اقرأ الكناب من هون ؟
+6355,2,3 stars,3_duplicate,exact_duplicate_same_label,D36e04785de,2,2,6050, حلو خفيف الجمله اللى فاكرها منه مصر مفعول به منصوب عليه دائما عجبنى فى حصه الاقتصاد الواحد لو كان يعرف كان عمل وطلع بحاجه وهو فى الكليه تنفعوا فى القاعده اللى مش باين ليها نهايه دي
+12886,1,2 stars,3_duplicate,exact_duplicate_same_label,D37f3723c75,2,1,12871, مقآلآت سآخره ، نآقده لكن بعضهآ عورت لي راسي ومريت عليها مُرور الكرآم !
+5868,2,3 stars,3_duplicate,exact_duplicate_same_label,D38c68ece1a,2,2,5442, رواية جميلة . بس هل انا استفدت حاجه منها بعد قرأتها؟؟ الاجابه لا
+8844,3,4 stars,3_duplicate,exact_duplicate_same_label,D3e6509475e,2,3,7098, مخيف بشكل يفوق الوصف
+13447,2,3 stars,3_duplicate,exact_duplicate_same_label,D40fbcf19c4,2,2,6625," لم أشعر في يوتوبيا بالفارق الزمني بقدر ما شعرت بالفجوة الطبقية بين أهل ""يوتوبيا"" ومن هم بخارجها بين عالمين مخنلفيين كل منهم ينظر إلى الآخر على أنه شئ من خيال"
+1923,0,1 star,3_duplicate,exact_duplicate_same_label,D43a21b59cb,2,0,420, الكتاب كئيب وانا امر بحالة من الكآبة جاهدت لانهاءه التشبيهات واسلوب الكتابة جميل لكن الأجمل لو اضفنا بعض من الامل فيه فهذا مانبحث عنه.
+1316,0,1 star,3_duplicate,exact_duplicate_same_label,D43da383b56,2,0,985, اي كلم في اي حتة
+3158,1,2 stars,3_duplicate,exact_duplicate_same_label,D450dd7ef04,2,1,2466, ظريف اذا عتبرناه مجرد ثرثرة و لكنه يفتقر نكهة سارة درويش المميزة لللاسف .الكاتبة لديها ما هو انقى من ذلك
+9151,3,4 stars,3_duplicate,exact_duplicate_same_label,D452c839de0,2,3,7974, أحد أجمل الروايات التي قرأتها ، وأكثرها إثارة للألم . تصور الرواياة أسوء توقعتنا إذا استمر الواقع الذي نعيشه على ماهو عليه، وإذا ما أخذت الفجوة بين الفقراء و الأغنياء تزداد اتساعا.
+12323,0,1 star,3_duplicate,exact_duplicate_same_label,D4673bccb89,2,0,476, ساذجة حبتين تلاتة
+2167,0,1 star,3_duplicate,exact_duplicate_same_label,D46f8a6b256,2,0,969, مش باقتنع عامة بتحليلات جلال أمين بحس إن واحد أجنبي بيكتب عن مصر
+4110,1,2 stars,3_duplicate,exact_duplicate_same_label,D47342c6356,2,1,2804, الرواية لا تقارن مع رواية ذاكرة الجسد ،، لم تعجبني لا لغة ولا موضوعًا
+13150,2,3 stars,3_duplicate,exact_duplicate_same_label,D48d4623b9c,2,2,6658," كانت لتستحق العلامة الكاملة لولا الملل في الثلث الأخير منها و الصدف المفتعلة في الأحداث , بداية الرواية مميزة جدا و الرواية ككل مبذول فيها جهد جبار ولا أخفي إعجابي الشديد بأهداف سويف"
+3243,1,2 stars,3_duplicate,exact_duplicate_same_label,D4945ff31c3,2,1,2955, تشاؤم ما قبل 25 يناير
+895,0,1 star,3_duplicate,exact_duplicate_same_label,D4e208de361,2,0,46, تقييمي للرواية مش الناحية الأدبية. كنت متخيلة إني هالاقي معلومات كتيرة و ثرية عن واحة سيوة
+1351,0,1 star,3_duplicate,exact_duplicate_same_label,D4e47b68ce2,2,0,728, الكتاب عبارة عن مقالات وخواطر خفيفه وبها من التكرار الشيء الكثير ، قرأته بناءاً على المديح والشهرة التي حظي بها إلا أنه لا جديد في أفكاره ، وبرأيي فهو لا يستحق تلك الضجة التي أحدثها. النجمة الوحيدة كانت لمقال (ماذا لو اختفت الدائرة)
+1861,0,1 star,3_duplicate,exact_duplicate_same_label,D50d8e3eae3,2,0,1335, القصة ارحم شوية من القرف اللى كانت قبليها بس برضو متستحقش كل الضجة اللى حصلت ليها و قصة بوليسية و الكلام الفاضى ده برضو مش اكتر من فيلم عربى فى التمانينات كمان كان مطلع الاسر اليهودية فى مصر انهم جواسيس و ده مش حقيقة ابدا و شئ فى منتهى الحقارة و العنصرية
+1252,0,1 star,3_duplicate,exact_duplicate_same_label,D511b93cc56,2,0,73, ما عجبنيش ممل بدرجة كبيره
+1238,0,1 star,3_duplicate,exact_duplicate_same_label,D518fe15e00,2,0,1140, رواية سيئة جدا جدا شعرت بالاحباط بعد قرائتها وندمت على شرائها لا اعرف سبب الضجة المثاره حولها فيها شبه من ملحمة الحرافيش لنجيب محفوظ لكن رواية نجيب محفوظ افضل منها بكثير جدا لا انصح بها ابدا
+6443,2,3 stars,3_duplicate,exact_duplicate_same_label,D51c479f3f6,2,2,6168, قرائتها بعد الثورةأضاعت نصف متعتها.
+6951,2,3 stars,3_duplicate,exact_duplicate_same_label,D535e197aa2,2,2,5827, الرواية بها الكثير من الجوانب الفنية الجيدة لكنها أيضا تحمل الكثير من المباشرة
+12181,0,1 star,3_duplicate,exact_duplicate_same_label,D5400213ae7,2,0,11989, كمية من الحزن والاكتئاب ، لم استطع اكمالها للأسف !
+1329,0,1 star,3_duplicate,exact_duplicate_same_label,D545ce6346c,2,0,202, جيد القصة . بديع السياق لكنه تشاؤمي . ولا يرقى لمستوى الحقيقي ! لكنه جيد كرواية على أي حال
+1719,0,1 star,3_duplicate,exact_duplicate_same_label,D5631da2e79,2,0,153, لم افهم المغزي من الروايه !
+11872,0,1 star,3_duplicate,exact_duplicate_same_label,D585a608e83,2,0,1184," للأمانة لم أستطع إكمال الرواية ، تفاصيلها كثيرة جداً جداً ومملة ، فيها الكثير من المفردات الصعبة ""لو وضع هامش لمعاني الكلمات لتجاوز صفحات الرواية"" ، رواية اقتربت من نصفها ولم تشدني أبداً ، رتمها بطيء وممل ، فلم استطع أكمالها .!"
+13515,2,3 stars,3_duplicate,exact_duplicate_same_label,D5882c04025,2,2,6403, تقيمي غير دقيق قرأته قبل ما يقارب ١٠ سنوات
+12131,0,1 star,3_duplicate,exact_duplicate_same_label,D59dd9e356f,2,0,1029, رواية انهزامية إلا حد الملل;
+2049,0,1 star,3_duplicate,exact_duplicate_same_label,D5baae92399,2,0,121, اهنئ الكاتب على وزنه الجديد لكني ارفض سخريته من نفسه في كل اجزاء الكتاب
+5706,2,3 stars,3_duplicate,exact_duplicate_same_label,D5c00a09953,2,2,5104, بيضحك وخلاص
+6198,2,3 stars,3_duplicate,exact_duplicate_same_label,D5dc92636bf,2,2,4981, هي جميلة لكن يمكن ان تخمن انها مكتوبة على مرحلتين الاول كان مزاج ونوايا الكاتب مختلفين عن الجزء الثاني وأغضبتني أحياناً
+4362,1,2 stars,3_duplicate,exact_duplicate_same_label,D5ddf8c0556,2,1,2375, كتاب جيد نوعاً ما، لم أندم على قرائته. الرواية غريبة تقريباً! أعتقد ان الكاتب ينوي اصدار جزء ثانٍ للرواية.
+11397,4,5 stars,3_duplicate,exact_duplicate_same_label,D61b34d22e3,2,4,11259, رواية رائعة . من الروايات القليلة التى فاجأتنى
+3991,1,2 stars,3_duplicate,exact_duplicate_same_label,D62a9410cf8,2,1,2489," أعتقد أننني أخطأت في اختيار الرواية التي أقرأها هذه المره حاولت كثيرا أثناء قرائتي لها تجاهل تلك الألفاظ المثيره للإشمئزاز لأنني أردت معرفة النهايه مع ذلك لا أنكر أنها كانت ممتعه ومختلفه بعض الشيئ تألمت كثيرا لنهاية جابر واخته """
+8463,3,4 stars,3_duplicate,exact_duplicate_same_label,D63a207f83a,2,3,7848, لما واحد يقولي خليك انسان بجد . احب استفسر منه : بس ده انا كدة ممكن ابقى وحش جدا ؟؟!! الرواية صادمة و قوية جدا ، بسبب انها تكشف عن ما يمكن ان يصير عليه الانسان اذا ما فرغ كل شئ من مضمونه .
+8283,3,4 stars,3_duplicate,exact_duplicate_same_label,D63fe72f325,3,3,7763," مش عارف هيا صغيرة جدا ولا من حلاوتها خلصت بسرعه بس بردو في احساس انها صغيرة ترتيب الاحداث جاااحد جامد جدا والنهاية ملحمية بس كنت مستني ""نهاية"" في النهاية مش مجرد شكل ملحمي جميل"
+8691,3,4 stars,3_duplicate,exact_duplicate_same_label,D63fe72f325,3,3,7763," مش عارف هيا صغيرة جدا ولا من حلاوتها خلصت بسرعه بس بردو في احساس انها صغيرة ترتيب الاحداث جاااحد جامد جدا والنهاية ملحمية بس كنت مستني ""نهاية"" في النهاية مش مجرد شكل ملحمي جميل"
+2301,0,1 star,3_duplicate,exact_duplicate_same_label,D64866d1b0d,2,0,2182, تفخيم ومبالغة في عرض النص . تكرار في الأفكار ودوران حول دائرة بلا مركز
+11443,4,5 stars,3_duplicate,exact_duplicate_same_label,D659d7cd1fb,2,4,10243, برأيي المتواضع شقة الحرية هي من أجمل روايات الكتاب السعوديين رائعة فعلا
+4657,1,2 stars,3_duplicate,exact_duplicate_same_label,D6989e2affa,2,1,3038, العنوان بواد والكتاب بواد أخر.بسيط سرده حلو بس ماحسيت أنو حكى عن لغز الموت.بجوز كنت منتظره غير شي.بس فعلا هو غير شي
+11939,0,1 star,3_duplicate,exact_duplicate_same_label,D69a6ef5109,2,0,1955, ممل جدا
+909,0,1 star,3_duplicate,exact_duplicate_same_label,D69fe96fd61,2,0,219, خيال علمي سخيف بس تنفع فلم رعب للاطفال تحت سن خامسة
+12849,1,2 stars,3_duplicate,exact_duplicate_same_label,D6ad83a71af,2,1,4010, مبدع هو علوان في الرومنسيات فلماذا يتجه الى غيرها؟؟ رغم اني اغرقت رواياته الثلاثة من الدموع والتأثر، أتت هذة الرواية بالخيبة :( لماذا ياعلوان ؟؟
+9261,3,4 stars,3_duplicate,exact_duplicate_same_label,D6dd8c7e537,2,3,7550, أحمد خالد توفيق يمتلك قدرة عجيبة على خلق عوالم إفتراضية
+11819,0,1 star,3_duplicate,exact_duplicate_same_label,D6ecb40eee5,2,0,766, ماعجبنيش مش عارف حاسس انه زودها و بقت نفس الافكار و الكلمات و المعانى بتتكرر مايمنعش ان كان فيه مقطوعات كويسه بس قليله
+6815,2,3 stars,3_duplicate,exact_duplicate_same_label,D6ed88b8617,2,2,5878, جيدة
+13376,2,3 stars,3_duplicate,exact_duplicate_same_label,D6fa78b7369,2,2,12962, فيه تشابة بينها وبين العصفورية .هي ابسط .انا حبيت العصفورية اكثر
+1515,0,1 star,3_duplicate,exact_duplicate_same_label,D700a8ebd6b,2,0,1356, فيما يخص تقييم أسلوب الكتابة فهو جميل ومتمرس، أما فيما يخص الأحداث فإنني أعطي صفراً لحياة معذبة ومليئة بالإنحلال كهذه.
+4157,1,2 stars,3_duplicate,exact_duplicate_same_label,D709064c322,2,1,3832, كلاسيكي جدا في عرض السيرة النبوية. لم يأت بالجديد
+3236,1,2 stars,3_duplicate,exact_duplicate_same_label,D727bef8422,2,1,2926, ما اعجبنى هو اسلوب الكاتبة لكن القصة ذات نفسها لم تثر فضولى
+1142,0,1 star,3_duplicate,exact_duplicate_same_label,D7295ec9e60,2,0,608, أنا مش عارفه أقول ف الروايه إيه بجد مصدومه جرعه كبيرة من الإيحاءات والتعبيرات الجنسيه منكرش انه أبدع ف وصف لحالات نفسيه معينه بس أنا حاسه إنها نسخه مكرره من تراب ألماس عامه هو رأيى ك قارءه ممكن الناقد يشوف فيها حاجه انا مشفتهاش
+1983,0,1 star,3_duplicate,exact_duplicate_same_label,D73f177a802,2,0,1723, أنهيته بشق الأنفس! ، لم يعجبني . تعبيرات مكررة ، اقتباسات ، وتشبيهات لا داعي لها لم أشعر بمشاعر الكاتب والحب الذي يصفه أبداً ليته يكتب حقاً
+1535,0,1 star,3_duplicate,exact_duplicate_same_label,D7a65511f46,2,0,9, ممله بعض الشئ و نهاية دارمية بحته
+11504,4,5 stars,3_duplicate,exact_duplicate_same_label,D7e8beb3f15,2,4,10537," رواية رائعة ,, فيها واقعية تصدم اللي يقراها بس زي ما قال دكتور أحمد انه بيدق ناقوس الخطر بالرواية دي اسلوب رائع كعادة الكاتب ,, وابداع في انه اتكلم بلسان شخصيات متناقضة"
+3931,1,2 stars,3_duplicate,exact_duplicate_same_label,D7f9c48339a,2,1,3876, لم تعجبني كثيرا لأنها معتمدة شبه كليا على نجاح حكومة الظل
+1684,0,1 star,3_duplicate,exact_duplicate_same_label,D7fbddce98d,2,0,1553, اول مرة فى حياتى ما اقدرش أكمل كتاب من فرط خجلى منه وانه يوصلنى لمرحلة التقزز ما انصحش بقرائته اطلاقاً برغم روعة تفصيل الشخصيات والتشويق فى البداية واحساسك انك كمكان الشخصيات دى ويمكن عشان كده بقى الامر اصعب
+4972,2,3 stars,3_duplicate,exact_duplicate_same_label,D81ecbf8da9,2,2,4952, بالرغم من انها الروايه الحاصله على البلوكر وتقيمها عالي الا اني اجدها عاديه بخلاف اني تعرفت لاول مره ان هناك جماعه او طائفه تطلق عليها الدروز
+941,0,1 star,3_duplicate,exact_duplicate_same_label,D8215ab3474,2,0,310, نجمة واحدة ، لم يعجبني الكتبا كثيرا ربما لأني لست ممن يسهـل تغييرهم بالكلام ، إلا الفصل الذي تحدث فيه لغة الجسد استمتعت به جداً وبدأت في عمل اختبارات لمن حولي ^_^
+1492,0,1 star,3_duplicate,exact_duplicate_same_label,D83455abf24,2,0,662, نفسى اعرف كيفية قراءة الكتاب. ممكن حد يفيدنى لو سمحتم؟؟؟؟
+1303,0,1 star,3_duplicate,exact_duplicate_same_label,D848b3597b5,2,0,272, نفرت منها بسبب المقدمه الطويله جدا والتى غالبا لم يكن لها أى داعٍ تجاوزت المقدمه ال23 صفحه والروايه فى مجملها عاديه وأعتقد أن الكاتب له أعمال أفضل من هذه بكثير
+1905,0,1 star,3_duplicate,exact_duplicate_same_label,D855583566a,2,0,1371, لا تضع مذكرات تركي الدخيل عن السمنة أو أي شيء ضمن اهتماماتك أبداً.
+12151,0,1 star,3_duplicate,exact_duplicate_same_label,D86fce11193,2,0,1413, ممممممممم أوفر :) خواطر ممله ، كلمات مكررة ونفس الصور والأسلوب في الخطاب والمفردات
+12237,0,1 star,3_duplicate,exact_duplicate_same_label,D87773f2aac,2,0,1577, لغة أثير جيّدة وثقافتها واطلاعها يخولانها أن تكتب شيئاً أفضل من هذه الرواية ، لم أحب الإبتذال رغم أنه كان عابراً في الرواية ولكن البعض يشعرني أن الحب يجب أن يدور في فلكٍ معين رخيص مما يزعجني حقاً ويجعلني أفكر في العدول عن إكمال أي كتاب كهذا ، تملك أسلوباً مشوقاً لكنني أظن أنها استعجلت جداً في إخراج هذا الكتاب ، وفكرة الرواية مفروغ منها مع بعض الإضافات هنا وهناك ، ربما يوماً تكتبين شيئاً أفضل يا أثير ! 
+2837,1,2 stars,3_duplicate,exact_duplicate_same_label,D87cbf7fb83,2,1,2402," ممتعة , لكني لم تعجبني بعض المفردات التهكمية"
+6205,2,3 stars,3_duplicate,exact_duplicate_same_label,D8872925a20,2,2,6177, قصة حب مستحيلة رائعة.وصف دقيق للأحداث و الشخصيات .اسلوب يوعدك بشىء ما مع قلب الصفحات.و نهاية افسدت كل شىء
+12884,1,2 stars,3_duplicate,exact_duplicate_same_label,D88f4d1e3eb,2,1,2420," على الرغم من إني كرهتها نوعًا ما لكن لا يمنع أن علاء يمتلك أسلوب التشويق و اسلوبه في استخدامه للقص والأنتقال للمشهد الآخر آدى إلى قوة في الرواية من وجهة نظري , ولو أنني لم اتصالح معها نوعًا ما ."
+12877,1,2 stars,3_duplicate,exact_duplicate_same_label,D8987f79eda,2,1,3742, سيرة ذاتية لكاتب تعلّم كيف يقرأ ويكتب متأخراً وقد يكون هذا السبب هو من جعل كتابة بذيء بشكل يصعب فية التعايش مع الاسى الطاغي على طفولتة !
+3817,1,2 stars,3_duplicate,exact_duplicate_same_label,D8a3d3560b8,2,1,2631, ليست كما اوحت عديد المراجعات و التقييمات !!ا
+1002,0,1 star,3_duplicate,exact_duplicate_same_label,D8c28af21f8,2,0,133," لم يعجبني الكتاب , أسلوب الكاتب في المدح مبالغ فيه , وصل إلى حد العبودية"
+6288,2,3 stars,3_duplicate,exact_duplicate_same_label,D8cb2872a10,2,2,5624, تمثيلها فيلما سينمائيا سيكون أروع
+7041,2,3 stars,3_duplicate,exact_duplicate_same_label,D8cb6113d70,2,2,4834, أقصوصة جميلة. يبدو أن القصيبي، رحمه الله، كتبها على عجل لذلك تختلف عن سابقاتها من روائعه. إلا أنها تصور لنا حال من يفقد جزءا من ذكرياته وحكاياته كل يوم. أجمل ما فيها حديثه الجميل لزوجته. رحمه الله
+14049,3,4 stars,3_duplicate,exact_duplicate_same_label,D8e3b3ec2e6,2,3,7239, علاء الأسواني عندة توليفة في شخصياتة تخليك حاسس انك شايف الناس اللي بتتعامل معاهم كل يوم اودامك. رواية رائعة ورتمها في الأخر علي اوي خلاني اجري على السطور ونهاية فيها كل ضعف البني ادم وقوته في التمسك بالحياة
+1796,0,1 star,3_duplicate,exact_duplicate_same_label,D8e90bf99be,2,0,1754, تتفاوت الفصول بين جميلة و مملة لم أستطع انهاءه ، مختلف عن تلك العتمة الباهرة. أثني عليه بره في والدته!
+12101,0,1 star,3_duplicate,exact_duplicate_same_label,D900ed48af0,2,0,12055, كلمة واحدة . فاكس
+3743,1,2 stars,3_duplicate,exact_duplicate_same_label,D904054a437,2,1,3649," , ما اكثركم ايها الراحلون الاعزاء وما اجهل القبور اللامباليه باقداركم مشاعر متباينه بين اسرتينواحده فيها 3 اجيال والتانيه فيها جيلين فقط وما بين الايمان والالحاد وما بين العاطفه والمصلحه تتارجح تلك الروايه"
+4226,1,2 stars,3_duplicate,exact_duplicate_same_label,D90a6417cd1,2,1,4016, الكاتبة ابدعت في السرد ووصف التفاصيل بجدارة ، لكن كرواية بوجه عام ماحبيتهاش وماعشتش معاها ولا عرفت اتعاطف مع بطلتها في اي موقف حصلها بالعكس ،كآبتها منفرة ،زي مابيقولوا كدة انها مأفورة وعايشة الدور اوي
+4411,1,2 stars,3_duplicate,exact_duplicate_same_label,D912923b09b,2,1,3001, كبداية حبيته كثير صرت اشتاق للبروفسور وهذيانه اتوقع انها بتكون من الكتب المفضله
+1756,0,1 star,3_duplicate,exact_duplicate_same_label,D918ca15fd1,2,0,700, لم يأسرني لأنني إما أن أقرأ نثرا حرا يتشكل في رواية أو قصة أو أن أقرأ شعرا مقيدا بوزن وقافية، النصوص التي بين بين، تصيبني بالملل:)
+14115,4,5 stars,3_duplicate,exact_duplicate_same_label,D92c4801d3a,2,4,11650, نبوءة لا زلنا في عرضة أن تتحقق.
+12128,0,1 star,3_duplicate,exact_duplicate_same_label,D9395fae098,2,0,872, كتاب ينفع للأطفال، والسطحيين والسذج
+5404,2,3 stars,3_duplicate,exact_duplicate_same_label,D93b6182fd6,2,2,4815, عدد من الفصول تمدك بأساليب في التعامل مع فئات من البشر هزلت معهم الحكاية ولكنك مضطر للتعامل معهم! الكتاب لطيف وخفيف وبعيد عن ماضقنا به ذرعاً من ترهات تقنيات تطوير الذات .
+5267,2,3 stars,3_duplicate,exact_duplicate_same_label,D94577b84c2,2,2,4777, رواية جيدة تستحضر عبق الصحراء بوساوسها و اقدارها و التاريخ بسلطانه الجبرى على نفوس المتلمسين . رواية جيدة امتعتنى .
+1716,0,1 star,3_duplicate,exact_duplicate_same_label,D948ab5b548,2,0,1531, فقط لأن سقف توقعاتي من الكاتب كان عاليًا!
+13179,2,3 stars,3_duplicate,exact_duplicate_same_label,D94a126f6e0,2,2,4787, مميزة وغريبة .
+2316,0,1 star,3_duplicate,exact_duplicate_same_label,D94b55bf0ec,2,0,477, لم يُعجبني أبدًا أرى أن الكاتبة بالغت كثييرًا و لو أننها لم تذكُر العُمر، لاعتقدت انها تتحدث عن عُمر الثمانين و ليس الأربعين! و لم أجد فيه حتّي جُملة تستحق الاقتباس. قد لا يكون سيء لكنّه حتمًا أُعطي أكبر من حجمه
+6569,2,3 stars,3_duplicate,exact_duplicate_same_label,D954a1fe018,2,2,6296, مليئة بالمعلومات
+8676,3,4 stars,3_duplicate,exact_duplicate_same_label,D966b3af612,2,3,8365, كئيبة إلى الحد الذي يفي بالغرض
+14341,4,5 stars,3_duplicate,exact_duplicate_same_label,D97c547a205,2,4,10279, عشقتها :)
+12457,1,2 stars,3_duplicate,exact_duplicate_same_label,D97d8c9f8a5,2,1,4130, الرواية سردية في المقام الأول، أحداث تلو أحداث تلو أحداث، مما يبعث على ملل غير قليل. أتفهم كيف أنها قد تكون مشوقة عندما نشرت مسلسلة ولكنها ثقيلة القراءة جملة واحدة
+9715,4,5 stars,3_duplicate,exact_duplicate_same_label,D987b2548a5,2,4,9713, افراح الروح فعلا
+816,0,1 star,3_duplicate,exact_duplicate_same_label,D9a9a354f01,2,0,293, طاب حد يقنعني!! حاسس إني ضيعت وقتي
+12050,0,1 star,3_duplicate,exact_duplicate_same_label,D9b4ab2bb56,2,0,1518, الكتاب يحتوي علي كثير من الحكم و الحكايات الخفيفه المفيده لكن يحتاج الي تقسيم أدق و إعادة ترتيب الموضوعات في سياق منطقي
+4355,1,2 stars,3_duplicate,exact_duplicate_same_label,D9b7280688e,2,1,3285, هو صحيح نجيب محفوظ وا نا حاسة بتقنيب ضمير على موضوع النجمتين ده . بس دى الحقيقة بقى مللت التفاصيل و الشخصيات الكتير الغير مؤثرة فى الاحداث . أنا أسفة يا عم نجيب :(
+13386,2,3 stars,3_duplicate,exact_duplicate_same_label,D9c3e565e8e,2,2,6596, عندما يفقد اشخاص ادميتهم و يقتنعون ان الاخرون لا يتمتعون بها و ليس من حفهم ذلك
+11678,4,5 stars,3_duplicate,exact_duplicate_same_label,D9d94726d30,2,4,9893, ممتع ومثير وجميل جدا أكثر بكثير مما تخيلت
+13978,3,4 stars,3_duplicate,exact_duplicate_same_label,D9f082bae0c,2,3,7817, قصص أيام الطفولة، وما زال لها في النفس مكانة !
+14234,4,5 stars,3_duplicate,exact_duplicate_same_label,D9f55a569b4,2,4,11431, من اروع ما قرات
+943,0,1 star,3_duplicate,exact_duplicate_same_label,D9f6b767169,2,0,124, كنت أنوي أن اكتب نقد لاذع لهذا الكتاب لكني وجدت أن وقتي اثمن أن اضيعه في الكتابة عنه يكفي الوقت الضائع في قراءته ،في نظري الكتاب لا يساوي شئ
+11467,4,5 stars,3_duplicate,exact_duplicate_same_label,D9f6debe886,2,4,11391, جميلة جداً برغم كآبتها تعاطفت كثيراً مع منسية وكذلك جاسر والتمست لكليهما الأعذار لكني لم أتعاطف أبداً مع فتنة لا أعرف لماذا ربما هي الأخري ضحية شيء ما لكني لم أتعاطف معها أبداً
+11758,4,5 stars,3_duplicate,exact_duplicate_same_label,D9fcb9ef3d5,2,4,10453, رواية ممتازة لواحد من أفضل ثلاثة كتاب بوب أرت على الساحة العربية. الجديد فيها أنها ليست بوب أرت فأحمد خالد توفيق مزج في روايته الأولى بين الفلسفة الداروينية والمنفعية والفنتازيا
+5988,2,3 stars,3_duplicate,exact_duplicate_same_label,Da06823ac39,2,2,5696, كتاب ساخر بيناقش قضية التعليم فى مصر باسلوب جذاب مواقف كتير جدا عرضها الكاتب حصلتلى شخصيا فى مراحل التعليم لي سواء قبل الجامعى و الجامعى
+1222,0,1 star,3_duplicate,exact_duplicate_same_label,Da0a4eddb1c,2,0,4," ولاني ما أتقن قراءة ما بين السطور , ما استسغتها ماحبيت طريقة بنص السالفة تجيني سالفة ثانية .! ماعندي علم بالأمور السياسية لذا مااستوعبت ولا حتى النهاية .!"
+4624,1,2 stars,3_duplicate,exact_duplicate_same_label,Da0c0175c95,2,1,3019, كان هيفرق معايا كتير لو كنت قريته قبل الثورة
+12775,1,2 stars,3_duplicate,exact_duplicate_same_label,Da271c80db9,2,1,3294, امممم ماعجبني الكتاب ماعرفت الكاتب ايش كان يبي يوصل له ( رحمه الله )
+4461,1,2 stars,3_duplicate,exact_duplicate_same_label,Da4de29b973,2,1,4433, كلنا بنى ادمين ولكن من منا يستحق لقب انسان
+850,0,1 star,3_duplicate,exact_duplicate_same_label,Da5d94c6030,2,0,785, كتاب يجيب الكآبة!
+463,0,1 star,3_duplicate,exact_duplicate_same_label,Da657e9b772,2,0,439, خذلني الدكتور أحمد؛ لا استمتعت ولا ارتعبت ولا بلا بلا
+11823,0,1 star,3_duplicate,exact_duplicate_same_label,Daa7606ec6b,2,0,174, كنت اعتقد انني مع قراءة العبارات سأصل إلى طريقة الفراق التي حصلت لكني لم أعرف حتى من هي هذه الحبيبة ؟؟ هل هي زوجته السابقة ؟؟ أم ماذا ؟؟ الكتاب ممل
+9138,3,4 stars,3_duplicate,exact_duplicate_same_label,Dab3a825015,2,3,7880, رواية فرتيجو او فرتييييجو كما يجب ان يسميها بائعى الكتب المثقفين للغاية الرواية البكرية لاحمد مراد الذى كان حظه معى ان تعرفت عليه بتراب الماس اولا وهى الاخت الصغرى لفرتيجو لذلك اراها اكثر نضوجا وترابطا رغم انى كنت اراها وهمية قبل ان ارى فرتيجو رواية رائعة كتب بها احمد مراد اسمه كرائد جديد فى هذا الفن يصعد بسرعة الصاروخ اعجبنى ترابط الاحداث بشكل غريب وهو اكثر شئ مميز فى احمد مراد .رأيت الحادثة بعينى ورأيت حسام البيانيست وهى ينظر لى احببته رغم انه لا يزيد عن كومبارس فى الرواية اعجبنى نقاش عمر واحمد وصديقهم مدرس الاحياء الذى ظهر فى مشهد واحد لا علاقة له بالاحداث فكان عيبه انه اسرادا لا معنى له ولكنه كان مشهد ممتعا ومرفها وسط احداث الرواية المتلاحقة تلاقى احمد مراد فى تراب الماس بعض ما وقع فيه هنا من اسراد واسبال لا علاقة له بالاحداث يتخذ الجريمة شكلا محوريا فى صميم الرواية وهذا جيد ولكن كرره فى تراب الماس-وان كان مختلفا- وهذا ليس جيد احببت غادة خلقها باحكام وصنع ميزتها وعيبها واجبرك ان تحترمها وان افلتت منه بعض اللقطات لمرضى السمع الضعيف الكاتب موهوم بالنهايات السعيدة كعادة جميع المصريين وولذلك يعطيها للقارئ فى نهاية كل رواياته وهى مخالفة لما فى الواقع وهذا ضعف هى اقرب الى سيرة ذاتية لاحمد كمال وليست رواية مترابطة الاحداث بين اكثر من شخص مثل تراب الماس لا استطيع ان افهم سر ارتباط الصلع او الشعر القليل بأحمد مراد واللى هو معقد واللى ايه :) فى النهاية استمعت بها جدا ومن افضل ما قرأت (حتى الاّن) شكرا احمد مراد 
+12366,1,2 stars,3_duplicate,exact_duplicate_same_label,Dac1ddd8a01,2,1,3661, لها نكهة مختلفة عما قرأته لنجيب من قبل
+953,0,1 star,3_duplicate,exact_duplicate_same_label,Dad56343e8a,2,0,945, كرهتها بكل معاني الكلمة . أول مرة اقرا حاجة لدكتور احمد واكرهها كدة ممكن اللي بيقوله دة يحصل بس احنا مش عايزين حد يقولنا كدة على اساس انها مش ناقصة ( قفلت لي اليوم بدري بدري )فعلا منصحش حد لا يقراها ولا يشتريها
+1761,0,1 star,3_duplicate,exact_duplicate_same_label,Daf50feff76,2,0,1457, الحمد لله اني مشترتهاش
+1209,0,1 star,3_duplicate,exact_duplicate_same_label,Db00042c709,2,0,798, لا أنصح باقتنائها، وليتها انتقلت لرف الكتب التي لم أستطع إكمالها. ولا أعرف كيف أصبحت ضمن القائمة القصيرة لجائزة البوكر !
+10900,4,5 stars,3_duplicate,exact_duplicate_same_label,Db1000631b2,2,4,9905, رائع حد البكاء. رائع حتى الألم. رائع حد الخيال رائع حد الغمام. . . . من أروع ما قرأت لدرويش. كل قصيدة أجمل من التي قبلها. . . أحببته هنا جداً، وجدته رقيقاً وعذباً
+2890,1,2 stars,3_duplicate,exact_duplicate_same_label,Db2b3c5719c,2,1,2505, تنبؤ وارد جدا للحال اللى هتبقى عليه مصر لو استمرينا فى نفس الطريق اللى !!!!احنا ماشيين فيه
+3597,1,2 stars,3_duplicate,exact_duplicate_same_label,Db2f71f1482,2,1,2828, لم أنبهر كثيرا بالبيئة الصحراوية و مشاكل الثقافة البدوية . ربما نفوري من تلك الاشياء هو سبب نفوري من جو الرواية
+790,0,1 star,3_duplicate,exact_duplicate_same_label,Db4edf73002,2,0,47, من أسوأ ما قرأت !!
+12262,0,1 star,3_duplicate,exact_duplicate_same_label,Db5e0102aa1,2,0,166, كآبة قاتلة، سامح الله الكاتبة يدهس طفلها أمامها بعد أن سقطت منه لعبته المفضلة وهو ابن الخامسة تبدأ هي لعبتها مع الموت في ذكرى وفاته فتموت وتحيى ثم تموت وتحيى لبضع سنوات لا أعتقد أن الكاتبة تركت مفردًا للحزن لم تستخدمه أو تعبيرًا لم تورده قاسية تجبرك على عدم إنهائها وإن حاولت
+5392,2,3 stars,3_duplicate,exact_duplicate_same_label,Db70e4b7871,2,2,5229," قصة جبتلى اكتئاب . عن حياة المغتربين و فقدانهم هويتهم و فقدان الاتزان فى حياتهم . و نهايتها كئيبة لأقصى درجة . هيه شبه قصته ""غرفة العناية المركزة "" . نفس الفكرة من وجود قصص كتيرة مرتبطة بشئ واحد . بس ""غرفة العناية المركزة "" عجبتنى اكتر"
+3950,1,2 stars,3_duplicate,exact_duplicate_same_label,Db7a7e09b12,2,1,2456," لم أستمتع كثيراً بقراءة الكتاب صراحة. قد يكون بسبب أن اللغة والمصطلحات قديمة وفيها شيء من الصعوبة. النصائح كانت جميلة على شكل قصص, لكني أحسست بأن هذه المصطلحات لو غُيرت لمصطلحات أبسط, لناسب هذا الكتاب صغار السن والأطفال. وجهة نظري فقط"
+14462,4,5 stars,3_duplicate,exact_duplicate_same_label,Db9bbd8749a,2,4,9678, استمتعت كثيرا بقراءة الرحلة الفكرية للدكتور عبدالوهاب المسيري رحمه الله و أسكنه فسيح جناته .
+1827,0,1 star,3_duplicate,exact_duplicate_same_label,Dba6132933e,2,0,1778, الرواية شخصياتها سطحية جدا. خرجت منها بأسمائهم بس. فكرة الهوة الإجتماعية فكرة حلوه جدا بس متتعرضش بالأسلوب ده. انا كنت حاسس اني امام قصه رعب للاطفال. انا لما جبتها اتشجعت بخلفية الكاتب في قصصه اللي كنت بقراهالو زمان بس اسلوبه صدمني بعدم تطوره
+3592,1,2 stars,3_duplicate,exact_duplicate_same_label,Dbb0310e01b,2,1,2683, مدة القراءة : ساعتين هلوسات مُسن مريض بمحبوبته الصغيرة . ذكرياته . مقاطع من روايات كتبها . لـم تكن أكثر من ذلك . لم تعجبني كثيرا . رغم حٌبي لـ غازي القصيبي
+4200,1,2 stars,3_duplicate,exact_duplicate_same_label,Dbb1ef9e482,2,1,2528, جميله ولكنه لوّث جمالها بالعديد من التفاصيل الجنسية المتكرره التي لم اجد لها عذرا
+12039,0,1 star,3_duplicate,exact_duplicate_same_label,Dbb5b9943b2,2,0,690, لم أقرأ أسوأ منها فى حياتى . الأسلوب ممل جدا و لا تستحق لقب رواية أصلا .
+14190,4,5 stars,3_duplicate,exact_duplicate_same_label,Dbd2d3bb585,2,4,10072, يوتوبيا ليست محض خيال بل هى حقيقه موجوده
+2155,0,1 star,3_duplicate,exact_duplicate_same_label,Dbd4624ec9b,2,0,1579, نجمة واحدة فقط وصلت للصفحة ال42 واكتفيت كتاب ممل للغاية ليتها تقرأ ؟! اعترف الكاتب بصريح العبارة : إنها تقرأ ولكنها ترد بداخلها ! أضعت وقتي بقراءة ال42 صفحة ! للأسف
+3422,1,2 stars,3_duplicate,exact_duplicate_same_label,Dbe0d45dca4,2,1,3008," نصوص طفولية بقلم ناضجة , لأصحاب الخيال الواسع"
+2210,0,1 star,3_duplicate,exact_duplicate_same_label,Dbe23a00772,2,0,670," من وجهة نظرى إن العمل فقير من الناحية الفنية من جهة سرد الأحداث فهو مقبول نسبيا اسم الكتاب مأخوذ من ""يوتوبيا"" ل""توماس مور"" و القصة مأخوذة من ""العالم الطريف"" ل""ألدوس هكسلى"". لم يعجبنى"
+1439,0,1 star,3_duplicate,exact_duplicate_same_label,Dbe4e825aea,2,0,1155, انا مقدرتش أكمله لنصه . مش عارفة هو اللي بتفلسف زيادة ع اللازم ولا انا اللي مش بحب الفلسفة . المهم انه كتاب غير مسلي أو مفيد بالكرة
+1280,0,1 star,3_duplicate,exact_duplicate_same_label,Dbf08bcba9f,2,0,1022, أكره من يُبسّط قضية الخيانة الزوجية ويضع لها مبررات . هذه الرواية فعلت ذلك . لذلك لم أحبها على الإطلاق .
+12376,1,2 stars,3_duplicate,exact_duplicate_same_label,Dc01b3e45e8,2,1,4345, استمتعت بقراءة بعضها فقط
+1031,0,1 star,3_duplicate,exact_duplicate_same_label,Dc028130037,2,0,132, ضحكني جدا جدا
+6640,2,3 stars,3_duplicate,exact_duplicate_same_label,Dc086197623,2,2,5886, مع اعتراضي على ألفاظ كتير لكن يظل فيها جوانب تخليك عايز تقراها مع إنها في أركان كتير منها بـ تبقى غريبة !
+4465,1,2 stars,3_duplicate,exact_duplicate_same_label,Dc1e3943938,2,1,2833," لم تروقني الرواية بشكل كبير لا أعلم إن كانت نظرة الكاتب تشاؤمية ا واقعية ام هو الإبتذال طغي في وصف الأحداث في المجمل, مضمونها جميل ولا بأس به"
+2123,0,1 star,3_duplicate,exact_duplicate_same_label,Dc2e8dc7440,2,0,80, ليست بقدر مااخبروني عنها
+1105,0,1 star,3_duplicate,exact_duplicate_same_label,Dc32068f8f2,2,0,294, مملة لاقصى درجة
+413,0,1 star,3_duplicate,exact_duplicate_same_label,Dc4deff2e17,2,0,41, لم آنبهر بمضمون هذه الرواية ابدًا كما كما يجب علي بما أنه الكاتب العظيم نجيب محفوظ
+1600,0,1 star,3_duplicate,exact_duplicate_same_label,Dc535c5bbfc,2,0,697, إنه الكتاب الذي قررت أنني لن أكمله! كتاب سيء! سيء للغاية!! سخيف وسمج ومبتذل! يعععع قوي يعني!!
+11529,4,5 stars,3_duplicate,exact_duplicate_same_label,Dc5a6ff7fc7,2,4,11272, من أفضل الكتب التي قرأتها
+12011,0,1 star,3_duplicate,exact_duplicate_same_label,Dc7c903a82e,2,0,11979, اغلب المواضيع اللي يتكلم عنها سياسية بحت باختصار ماحبيته لانه يحتاج لشخص عنده خلفية واسعه بالسياسة
+4485,1,2 stars,3_duplicate,exact_duplicate_same_label,Dc7d4fa86cd,2,1,4071, همممم! ماعندي ريفيو حاليا. بفكر وبرجع ان شاءالله
+5888,2,3 stars,3_duplicate,exact_duplicate_same_label,Dc9c53422e1,2,2,4837," مجملها جيد ولكن يشوبها شئ من السطحية ، وشئ من "" الأفوّرة "" و اشتمم رائحة نجيب محفوظ بين طيات السطور مخلوط باسلوب أحمد خالد توفيق المائل للإسلوب الغربي"
+5925,2,3 stars,3_duplicate,exact_duplicate_same_label,Dca02307bb7,2,2,5498, الكتاب عبارة عن الثلاث فصول الأولى
+12754,1,2 stars,3_duplicate,exact_duplicate_same_label,Dca1885ca52,2,1,3544, رواية جميلة .مليئة بالتفاصيل السياسية المختلطة بخرافات البروفسور
+3860,1,2 stars,3_duplicate,exact_duplicate_same_label,Dca6a3eaeaf,2,1,2664, كتاب جميل الصراحة خفيف اللغة و خفيف الظل به بعض الاشياء التي اضحكتني وبعضها فقط ابتسامة قليل جدا ما دعاني الى التامل و التفكر ، كتاب موجه في غالبيته لمن هو دون 23 سنة ، لكنه يبقى جميل لكل الاعمار ، ويبقى هذا راي الشخصي
+1481,0,1 star,3_duplicate,exact_duplicate_same_label,Dcb0d2bd6c7,2,0,357, لا اعتبرها رواية انما هي مجموعة من المقالات العبثية الساقطة لتقديس المرأة.لسنا بحاجة إلى التحقير من شان الرجال لإثبات مكانة المرأة. ويضاف إلى ذلك بعض التجاوزات ضد المعتقدات الدينية والاستعانة بـأحاديث في غير مكانها وبلا تفسير وكأن معنى الحديث اقتصر على فهم الكاتب.
+12043,0,1 star,3_duplicate,exact_duplicate_same_label,Dcb5e0c4fdd,2,0,12033, سأصير يوماً ما أريد ! سأصيرُ يوماً طائراً و أسلُ من عَدَمي وجودي !
+10103,4,5 stars,3_duplicate,exact_duplicate_same_label,Dccd50b8c51,2,4,9771, الكتاب ده مش ممكن بجد مجموعة مقالات متميزة . يكفيه مقالات مخلوقات كانت رجالا!! عبقري هو أحمد خالد توفيق
+12244,0,1 star,3_duplicate,exact_duplicate_same_label,Dcd166749c2,2,0,43, قرأت اول فصلين .شِعرت بأنه لم يأت بجديد كأنك تقرأ كتاب كيف تحكم شعبك فى 24 ساعة ربما الكتاب أخذ شهرته لأنه اول ما تحدث فى كيفية حكم الشعوب أما الأن فسأدهش حتما إذا اعطاه احد خمسة نجوم !
+2350,0,1 star,3_duplicate,exact_duplicate_same_label,Dcd17b9502c,2,0,1823," قصة إنقسام الناس إلي طبقتين ؛ نخبة و حثالة بيعيشوا تحت الأرض , قديمة ومكررة . الكاتب متخوف جداااا من حال البلد في الوقت الحالي وده أثر علي نظرته للمستقبل و لذلك توقعه مستقبل لا أخلاقي , جنسي , بدون أي مبادئ . رغم إن فكرة الرواية مكررة , إلا إني قرأتها علشان استمتع بفلسفات دكتور أحمد ."
+2206,0,1 star,3_duplicate,exact_duplicate_same_label,Dceef077618,2,0,441, . لم تعجبني .
+2118,0,1 star,3_duplicate,exact_duplicate_same_label,Dcf39bb3123,2,0,1110, من اسوأ السير الذاتيه التي قرأتها بحياتي
+13109,2,3 stars,3_duplicate,exact_duplicate_same_label,Dcf56aa033d,2,2,6816, جميلة وصف بعض التفاصيل الصغيرة لشخصيات وحركات الوزراء والرؤساء الذين رافقهم الوزير والتقى بهم .استمتعت كثيرا بمرافقته
+12327,0,1 star,3_duplicate,exact_duplicate_same_label,Dd026f8a16b,2,0,191, كرهت حياه شخصيه عديمه المبادىء لاتهدف الا للمتعه وانانيه لاتشعر بغيرها لذا كرهت الروايه التى تصف احاسيسها
+10486,4,5 stars,3_duplicate,exact_duplicate_same_label,Dd03b7aa372,2,4,10474, الكتاب ده عظيم بيوصلك لحاجات انت كنت تاية عنها او مش واخد بالك منها
+13845,3,4 stars,3_duplicate,exact_duplicate_same_label,Dd05f16a8f2,2,3,9222, قرأتُها منذ أمدٍ بعيدٍ وأعتقد أني سأعيد قراءتَها قريبًا في إطار قراءة أعمال (صلاح عبد الصبور) الشعرية كاملة . ربما كانت شخصية (أبي بكر الشِّبليّ) مرسومةً بعناية . أحتاج إلى قراءة سيرة الشبلي أستاذ السائرين للتثبُّت من الأمر!!
+1225,0,1 star,3_duplicate,exact_duplicate_same_label,Dd0e4999caa,2,0,600, كتاب وروايه لا محل لهم من الإعراب . تقديس مقزز للمرأه ولا يستحق القراءه أسوء كتاب قرأته فى حياتى على الإطلاق ولا يمكن أن أنصح أحد بقرائته لولا قرائتى لعزازيل ما كنت لأقرأ شئ بعد ذلك ليوسف زيدان إسهاب غير مبرر وموضوع غير مثير وأسلوب بشع لا يشجع على القراءه
+6834,2,3 stars,3_duplicate,exact_duplicate_same_label,Dd1212f9cda,2,2,6072, الكتب جميل ولكن واقعيه الكاتب مصطدمه
+6672,2,3 stars,3_duplicate,exact_duplicate_same_label,Dd4105adbd7,2,2,5952, عندما تجتمع المتناقضات والتجارب المختلفة.فيه تجد حكمًا وآراءًا من جميع أصناف البشر عامتهم وعلماؤهم. مسلمهم وكافرهم . مؤكد لاتكفيه قراءة واحدة !
+6849,2,3 stars,3_duplicate,exact_duplicate_same_label,Dd92670dade,2,2,6660, ثلاثة لانها انقسمت بين ما اعجبني ومالا اعجبني.!!
+11719,4,5 stars,3_duplicate,exact_duplicate_same_label,Dda41b0df54,2,4,11588, أحلى كتاب قريته في حياتي
+14515,4,5 stars,3_duplicate,exact_duplicate_same_label,Dda66d5dcbb,2,4,10513, كتاب أكثر من رائع
+13595,3,4 stars,3_duplicate,exact_duplicate_same_label,Ddb431631c1,2,3,8182, باختصار ممتعة
+3419,1,2 stars,3_duplicate,exact_duplicate_same_label,Ddbff66f692,2,1,2846, يكيفيني القولُ بأن كل الغيومِ انقشعت ، و يبدو أنّه ليس لي نصيبٌ في كتابةِ رأيٍ كاملٍ عن هذه الثلاثية بعد بسبب المتصفح :$
+11976,0,1 star,3_duplicate,exact_duplicate_same_label,Dde1c894461,2,0,1254, عادية جداً لدرجة لا تستحق تقييمها
+3147,1,2 stars,3_duplicate,exact_duplicate_same_label,Ddf03764268,2,1,2400, في البداية تتعاطف مع آنا ولكن عندما تبدأ في أنانيتها و التفكير فقط في نفسها أصبحت غير قادرة على فهم الشخصية، ربما النسخةالمترجمةالتي لديّ أحدأسباب عدم الوضوح في بعض المواضع من الرواية بالنسبة لي
+12602,1,2 stars,3_duplicate,exact_duplicate_same_label,Ddf096efa1d,2,1,4264, الروايه فى البدايه كفيله بان تحبطك لمدة 20 سنه خصوصا وان لم تكن معتاد على قرائه مثل هذة الروايات الجريئه .لكن انا متاكدة ان الرؤيه هتكتمل عندما انتهى من قرائتها .لا انكر ان الروايه فيها مصطلحات تحفه .بس فى العموم بالنسبه لى هى روايه سوداويه بحته اللى مش هيفهم معانيها عدل هيحبط جدا
+12014,0,1 star,3_duplicate,exact_duplicate_same_label,De23a9e7ce2,2,0,1220, محاولة عظيمة جدا للنحت . النحت . النحت بص أنا معرفش قلبك طاوعك إزاي يا أحمد إنك تعمل العملة دي وتكتب العمل ده لكن براحتك إنت . يحسبلك المحاولة وإن كانت في إطار آخر الله معك
+12285,0,1 star,3_duplicate,exact_duplicate_same_label,De35a6d24e3,2,0,12133, كتاب سخيف
+1677,0,1 star,3_duplicate,exact_duplicate_same_label,De3fcb1a7f9,2,0,1109," كتاب لا أعرف لماذا اقتنيته , ربما لأن الكاتب مغربي ؟ , لا ربما لأنه ترجم لأكثر من ثلاثين لغة , لا أعرف بالضبط لماذا ؟ لكن ما إن قرأته حتى تبين لي مغرب الخمسينات و خصوصا المناطق الشمالية رواية تحكي حياة بائسة و حزينة لمحمد شكري ابتدأت بموت أخيه و انتهت بزيارته لأخيه في قبره قبل أن يذهب و هو في سن العشرين ليتعلم الأحرف الهجائية رواية حزينة لكن حياة محمد شكري تتمحور حور أربعة أشياء / الخمر - المومسات - التهريب - السب والشتم / حقيقة لم أستطع أن أصبر على الأسلوب الرديء الذي كتبت به الرواية أعطيت الرواية نجمة واحدة - لو وجدت نصف نجمة لأعطيتها فقط و لن أزيد عليها "
+14078,3,4 stars,3_duplicate,exact_duplicate_same_label,De420d18d16,2,3,13651, مازلت في صفيحاته الأولى ولكن اسلوب احلام البليغ والتشبيهات العجيبة التي تنسجها تكاد تقتلني كتاب إلى الان رااااائع جاري اكمال قراءته
+8439,3,4 stars,3_duplicate,exact_duplicate_same_label,De51dde1fc1,2,3,8162, حبيت الكتاب جدا يمكن لان افكارة تطابق افكاري ورأيي الشخصي عموما بكل شي ورد بالكتاب بس يبقى الاسلوب والطرح الذكي يلعب دور اكيد تحيتي للاستاذ احمد العسيلي واتمنى اشوف اله اصدرارات جديده قريبا لان واضح انو هو انسان لن يتوقف عقله عن التفكير والشك تماما مثلي .
+9388,3,4 stars,3_duplicate,exact_duplicate_same_label,De538f3a31a,2,3,8664, رغم سواد الرواية لمستقبلنا بس مش عايز اتخيل ان دة يحصل لينا ف يوم من الايام الحمد لله . الرواية قصيرة لدرجة انها خلصت على مرة واحدة احداثها سريعة لدرجة انها انتهت بسرعة
+1404,0,1 star,3_duplicate,exact_duplicate_same_label,De94c249867,2,0,980, لغة الرواية ركيكة جدا وهناك توصيف سردي للتفاصيل يصيب القارئ بالملل ، لم أفهم ماهو الداعي لهذا الكم من الإغراق الجنسي في الرواية ، روايات علاء الأسواني بالنسبة لي أصبحت إهدار للوقت و المال.
+10683,4,5 stars,3_duplicate,exact_duplicate_same_label,De9fcc2bf23,3,4,10316, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني
+11570,4,5 stars,3_duplicate,exact_duplicate_same_label,De9fcc2bf23,3,4,10316, اتشرف بدعوة حضراتكم لزيارة صفحة اول مكتبة علي فيسبوك لبيع الكتب بسعر الجملة والتوصيل مجاني
+1519,0,1 star,3_duplicate,exact_duplicate_same_label,Debb67a49cb,2,0,303," قاعد في الحمام زهقان ملان وللأسف مصاب بإمساك مزمن من زمان وحران وقرفان والمية قاطعة كمان, أقرا ""يوتوبيا"" ولما تخلص الرواية ماتنساش اذا طلعت من أهل يوتوبيا أستخدم ""الشفط""أو ""ورق التويلت"" واذا كنت تنتمي الى خارج أسوارها فاستخدم ورق الجرايد"
+6016,2,3 stars,3_duplicate,exact_duplicate_same_label,Dec6f8079d6,2,2,5909, وجع إنسانى مكتوب بلغة رائعة و سرد فائق البساطة يتيح للقارئ تخيل الأماكن و الملامح. أحببتها
+1639,0,1 star,3_duplicate,exact_duplicate_same_label,Dee1d60c4a1,2,0,1294, قرأت مقالات متفرقه . لم يرق لي بتاتا !
+8567,3,4 stars,3_duplicate,exact_duplicate_same_label,Deeb3ba5a52,2,3,8540, جامدة
+1458,0,1 star,3_duplicate,exact_duplicate_same_label,Deef4c75b71,2,0,540," الكتاب ليس كما توقعته , يحتوي على الفاظ غير مقبولة بالنسبة لي ,"
+7015,2,3 stars,3_duplicate,exact_duplicate_same_label,Df06c9de9c0,2,2,5389, حينما تقوم ثورة الجياع .
+1185,0,1 star,3_duplicate,exact_duplicate_same_label,Df09f04bb39,2,0,144, بإستثناء المقدمة، الكتاب عبارة عن مجموعة صفحات مليئة بالرغى و الكلام الفاضى، هذا طبعا بالاضافة الى أن عنوان الكتاب ليس له علاقة إطلاقا بالمحتوى. حاولت جاهدا أن أكمل الكتاب لكن صراحة وجدتنى أضيع وقتى.
+1099,0,1 star,3_duplicate,exact_duplicate_same_label,Df914330916,2,0,129, خبل و هبل .هذه النجمة لمثابرتي وصمودي أمام هذا الخبل والهبل حتى أخر حرف .أحلام أرجوك كفي عن الكتابة !
+11774,0,1 star,3_duplicate,exact_duplicate_same_label,Df9b81bcb8c,2,0,20, اذا اردت ان تستمع لنفسك فقرأ .مصطفي محمود
+4293,1,2 stars,3_duplicate,exact_duplicate_same_label,Dfadb419c84,2,1,2867, كنت عارفة انها زي نادي القتال و أنا مش عاجبني نادي القتال بس قولت انه أنا بحب أسلوب أحمد العايدي و دا كفاية بس للأسف . مش قدرت فعلاً أكملها نجمتين . مع استمرار تفضلي لأسلوب أحمد العايدي :)
+1887,0,1 star,3_duplicate,exact_duplicate_same_label,Dfc3a88b235,2,0,6, توقفت عن قراءته ، لعدة اسباب. لم يعجبني الكتاب. يدخل في السياسة كثيراً وهي احداث حدثت قديماً في عهده
+1880,0,1 star,3_duplicate,exact_duplicate_same_label,Dff356600f1,2,0,1412, نصحتني بها احدى الصديقات . لم استطع اكمال اكثر من 5 صفحاآت . ليست من النوع الذي احب . :/
+4143,1,2 stars,3_duplicate,exact_duplicate_same_label,Dff3de55dac,2,1,3242, توقعت منة اثرا معلوماتي عن اليهودية وخاب توقعي شر خيبة

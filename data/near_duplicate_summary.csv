@@ -1,0 +1,4 @@
+comparison,queries,mean_max_sim,p95_max_sim,max_sim,queries>=0.80,queries>=0.90,queries>=0.95,queries>=0.99,pairs>=0.90,pairs_same_label_%
+val vs train,1437,0.2463,0.4681,0.9964,15,8,3,2,13,46.2
+test vs train,2873,0.2473,0.484,0.9892,31,11,7,0,18,38.9
+test vs val,2873,0.1795,0.3308,0.9533,6,2,1,0,2,50.0
