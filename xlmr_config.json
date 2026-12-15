@@ -1,0 +1,50 @@
+{
+  "model_name": "XLM-R",
+  "checkpoint": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+  "num_labels": 3,
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "label_mapping": {
+    "1 star": "negative",
+    "2 stars": "neutral",
+    "3 stars": "neutral",
+    "4 stars": "positive",
+    "5 stars": "positive"
+  },
+  "input_column": "text",
+  "config": {
+    "checkpoint": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+    "max_len": 256,
+    "learning_rate": 3e-05,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs_max": 3,
+    "best_epoch": 3,
+    "weight_decay": 0.01,
+    "warmup_steps": 0,
+    "seed": 42,
+    "selection_metric": "validation macro F1",
+    "epochs_run": 3,
+    "warmup_ratio": 0.0,
+    "early_stopping_patience": null,
+    "fp16": true,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "f1_macro",
+    "greater_is_better": true,
+    "save_total_limit": null,
+    "logging_steps": 50,
+    "input_text": "column `text`, raw (no cleaning or normalization)"
+  },
+  "from_printed_training_arguments": {
+    "optimizer": "adamw_torch_fused",
+    "lr_scheduler": "linear",
+    "max_grad_norm": 1.0
+  },
+  "n_parameters": 278045955,
+  "weights": "not included"
+}
