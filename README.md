@@ -1,37 +1,91 @@
-# Arabic-sentiment-NLP-Project
+# Arabic Sentiment Analysis — MARBERTv2
 
-Arabic sentiment analysis project (Basics of AI Skills course, NLP track). The goal is to classify Arabic text as positive or negative using AraBERT, and to provide a GUI where a user can enter text and see the predicted sentiment.
+Arabic sentiment classification project developed as part of the Basics of AI Skills course (NLP Track).
+
+This work focuses on fine-tuning **UBC-NLP/MARBERTv2** to classify Arabic reviews into five sentiment classes based on star ratings (1 to 5 stars).
+
+## Dataset
+
+The processed LABR dataset is divided into:
+
+| Split | Samples |
+|---|---:|
+| Training | 10,054 |
+| Validation | 1,437 |
+| Test | 2,873 |
+| **Total** | **14,364** |
+
+Label mapping:
+
+- 0 → 1 star
+- 1 → 2 stars
+- 2 → 3 stars
+- 3 → 4 stars
+- 4 → 5 stars
+
+## Notebooks
+
+- `MARBERTv2_LABR_Finetuning.ipynb`: Model fine-tuning, evaluation, and result generation.
+- `MARBERTv2_Hyperparameter_Tuning.ipynb`: Experiments with different learning rates and hyperparameter selection.
+
+## Main Results
+
+The main MARBERT evaluation on the test set:
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 0.5050 |
+| Macro Precision | 0.5009 |
+| Macro Recall | 0.5059 |
+| Macro F1 | 0.5020 |
+| Weighted F1 | 0.5011 |
+
+The main experiment used a learning rate of `1e-5`, maximum sequence length of 384, training batch size of 16, and evaluation batch size of 32.
+
+## Hyperparameter Tuning
+
+Three learning rates were compared:
+
+| Learning Rate | Validation Macro F1 |
+|---|---:|
+| 1e-5 | 0.5112 |
+| 2e-5 | 0.5007 |
+| 3e-5 | 0.5036 |
+
+The selected learning rate was `1e-5`.
+
+The tuning experiment's final test results are stored separately in `results/MARBERTv2_Tuning/final_test_results.json`.
 
 ## Project Structure
 
-```
+```text
 Arabic-sentiment-NLP-Project/
-├── api/               Backend that loads the trained model and serves predictions to the GUI
 ├── data/
-│   ├── raw/           Original dataset, never edited by hand
-│   └── processed/     Cleaned and split data (train / validation / test)
-├── notebooks/         Jupyter notebooks for exploration, preprocessing, training, and evaluation
-├── src/               Reusable Python code (cleaning functions, data loading, training, evaluation)
-├── models/            Trained model files and checkpoints
-├── reports/           Final report, plots, and result tables
-├── requirements.txt   Python dependencies
-├── .gitignore         Files Git should ignore
-└── README.md          This file
+│   └── processed/
+├── notebooks/
+│   ├── MARBERTv2_LABR_Finetuning.ipynb
+│   └── MARBERTv2_Hyperparameter_Tuning.ipynb
+├── results/
+│   ├── MARBERTv2_Tuning/
+│   ├── figures/
+│   ├── metrics/
+│   ├── predictions/
+│   └── training_history/
+├── src/
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
-## Folder Details
+## Results Files
 
-| Folder | What goes inside | Who uses it |
-|--------|------------------|-------------|
-| `api/` | `app.py` and any backend code that exposes the model to the GUI | GUI team |
-| `data/raw/` | The original dataset exactly as downloaded | Everyone (read only) |
-| `data/processed/` | Output of the preprocessing step | Training and evaluation |
-| `notebooks/` | `.ipynb` files, named with a number prefix such as `01_eda.ipynb`, `02_preprocessing.ipynb` | Everyone |
-| `src/` | `.py` modules imported by the notebooks and the API | Everyone |
-| `models/` | Saved model weights and tokenizer files | API and evaluation |
-| `reports/` | Final report document, confusion matrix, training curves | Documentation |
+- `results/metrics/MARBERT.json`: Main model test metrics and evaluation details.
+- `results/predictions/MARBERT_test_predictions.csv`: Test-set predictions.
+- `results/training_history/MARBERT_training_history.csv`: Main training history.
+- `results/MARBERTv2_Tuning/`: Hyperparameter tuning configuration, comparison, and evaluation outputs.
+- `results/figures/`: Main evaluation plots.
 
-## Setup (first time only)
+## Setup
 
 ```bash
 git clone https://github.com/ya-shwayt-larpers/Arabic-sentiment-NLP-Project.git
@@ -39,65 +93,4 @@ cd Arabic-sentiment-NLP-Project
 pip install -r requirements.txt
 ```
 
-## Team and Branches
-
-Each member has one personal branch named after her. You work only on your own branch for the whole project. Nobody pushes directly to `main`.
-
-
-## Team Workflow
-
-### 1. Create your branch (first time only)
-
-Replace `yourname` with your branch name from the table above.
-
-```bash
-git checkout -b yourname
-git push -u origin yourname
-```
-
-### 2. Every time you start working
-
-```bash
-git checkout yourname
-git pull origin main
-```
-
-`git pull origin main` brings the latest merged work from the team into your branch. Never skip it, otherwise your branch drifts away from `main` and you will get conflicts.
-
-### 3. Work only inside your own folder and files
-
-Do not edit files that belong to someone else's task.
-
-### 4. Save and push your work
-
-```bash
-git add .
-git commit -m "Short description of what you did"
-git push
-```
-
-### 5. Ask for a merge
-
-When you finish a piece of work, tell the project owner. She opens a Pull Request from your branch to `main`, reviews the changes under Files changed, and merges it. Do not delete your branch after the merge, you will keep using it.
-
-### 6. After your work is merged
-
-```bash
-git checkout yourname
-git pull origin main
-```
-
-## Rules
-
-1. Never push directly to `main`.
-2. Always run `git pull origin main` before you start working.
-3. Do not commit large files (trained models, big datasets). Upload them to Kaggle or Hugging Face and put the link in this README.
-4. Notebooks cause conflicts when two people edit the same file. Name your notebooks with your name, for example `02_preprocessing_janna.ipynb`, and do not edit someone else's notebook.
-5. Write clear commit messages that say what changed.
-6. If you get a merge conflict and are not sure what to do, stop and ask before forcing anything.
-
-
-
-- Dataset: (add link here)
-- Trained model: (add link here)
-- Kaggle notebook: (add link here)
+The notebooks were developed for Google Colab and use Hugging Face Transformers and PyTorch.

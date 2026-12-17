@@ -1,0 +1,4 @@
+learning_rate,best_validation_f1,best_checkpoint
+1e-05,0.5112,/content/drive/MyDrive/MARBERTv2_Tuning/experiments/lr_1e-05/checkpoint-2516
+3e-05,0.5036,/content/drive/MyDrive/MARBERTv2_Tuning/experiments/lr_3e-05/checkpoint-1887
+2e-05,0.5007,/content/drive/MyDrive/MARBERTv2_Tuning/experiments/lr_2e-05/checkpoint-1887

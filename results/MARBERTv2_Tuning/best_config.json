@@ -1,0 +1,14 @@
+{
+    "model_name": "UBC-NLP/MARBERTv2",
+    "learning_rate": 1e-05,
+    "max_length": 384,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "num_train_epochs": 5,
+    "weight_decay": 0.01,
+    "warmup_steps": 315,
+    "seed": 42,
+    "best_validation_f1": 0.5112,
+    "best_epoch": 4,
+    "best_checkpoint": "/content/drive/MyDrive/MARBERTv2_Tuning/experiments/lr_1e-05/checkpoint-2516"
+}
