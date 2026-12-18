@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "model_name": "AraBERT",
+  "split": "test",
+  "n_samples": 2873,
+  "metrics": {
+    "accuracy": 0.48277062304211626,
+    "macro_precision": 0.49786024498345044,
+    "macro_recall": 0.4833858490488982,
+    "macro_f1": 0.48745881366662314,
+    "weighted_precision": 0.4967936826718262,
+    "weighted_recall": 0.48277062304211626,
+    "weighted_f1": 0.48660511270881046,
+    "mae_stars": 0.6554124608423251,
+    "within_1_star": 0.8931430560389837
+  },
+  "bootstrap_ci_95": {
+    "accuracy": [
+      0.4653585102680125,
+      0.5005221023320571
+    ],
+    "macro_f1": [
+      0.4701136207712138,
+      0.5032398247095875
+    ],
+    "weighted_f1": [
+      0.4683513286293542,
+      0.5041651336179275
+    ],
+    "mae_stars": [
+      0.6303428471980509,
+      0.6832666202575705
+    ],
+    "within_1_star": [
+      0.8823529411764706,
+      0.9039331709014967
+    ]
+  },
+  "per_class": [
+    {
+      "label": 0,
+      "label_name": "1 star",
+      "precision": 0.6976284584980237,
+      "recall": 0.625886524822695,
+      "f1": 0.6598130841121496,
+      "support": 564
+    },
+    {
+      "label": 1,
+      "label_name": "2 stars",
+      "precision": 0.4387947269303202,
+      "recall": 0.4052173913043478,
+      "f1": 0.4213381555153707,
+      "support": 575
+    },
+    {
+      "label": 2,
+      "label_name": "3 stars",
+      "precision": 0.3776595744680851,
+      "recall": 0.3685121107266436,
+      "f1": 0.373029772329247,
+      "support": 578
+    },
+    {
+      "label": 3,
+      "label_name": "4 stars",
+      "precision": 0.3764404609475032,
+      "recall": 0.506896551724138,
+      "f1": 0.43203526818515803,
+      "support": 580
+    },
+    {
+      "label": 4,
+      "label_name": "5 stars",
+      "precision": 0.5987780040733197,
+      "recall": 0.5104166666666666,
+      "f1": 0.5510777881911902,
+      "support": 576
+    }
+  ],
+  "confusion_matrix": [
+    [
+      353,
+      148,
+      35,
+      18,
+      10
+    ],
+    [
+      116,
+      233,
+      143,
+      72,
+      11
+    ],
+    [
+      20,
+      116,
+      213,
+      184,
+      45
+    ],
+    [
+      7,
+      20,
+      128,
+      294,
+      131
+    ],
+    [
+      10,
+      14,
+      45,
+      213,
+      294
+    ]
+  ],
+  "model_size_mb": 540.8123,
+  "n_parameters": 135197189,
+  "train_seconds": 968.0818719863892,
+  "inference_ms_per_review": 4.5095773013759235,
+  "notes": "aubmindlab/bert-base-arabertv02 fine-tuned on LABR text, pre-processing: arabert.ArabertPreprocessor (aubmindlab/bert-base-arabertv02); best epoch selected using validation macro F1",
+  "config": {
+    "checkpoint": "aubmindlab/bert-base-arabertv02",
+    "max_len": 384,
+    "learning_rate": 3e-05,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs_max": 5,
+    "best_epoch": 3,
+    "weight_decay": 0.01,
+    "warmup_steps": 315,
+    "seed": 42,
+    "selection_metric": "validation macro F1",
+    "preprocessing": "arabert.ArabertPreprocessor (aubmindlab/bert-base-arabertv02)"
+  },
+  "val_metrics": {
+    "loss": 1.1980892419815063,
+    "accuracy": 0.4927,
+    "precision": 0.5134,
+    "recall": 0.4931,
+    "f1": 0.4978,
+    "weighted_f1": 0.497,
+    "runtime": 6.785,
+    "samples_per_second": 211.792,
+    "steps_per_second": 6.632,
+    "epoch": 5.0
+  },
+  "data_checksums": {
+    "train.csv": "c774921a401fd7b275ee112f4ddfd2e81dcf4154ccb4af9fc0ef0c7be0235e2d",
+    "val.csv": "0e25781acbd72780dc1c93a80e053e55ebd7f542040196d455d8acc08bc0f665",
+    "test.csv": "f2bf14255b30cb60a3b7e4e530931d504568d3b56d563ebe9a8bc0d6fb682b74"
+  },
+  "near_duplicate_sensitivity": [
+    {
+      "subset": "full_test (primary)",
+      "threshold": null,
+      "n": 2873,
+      "n_flagged": 0,
+      "accuracy": 0.48277062304211626,
+      "macro_precision": 0.49786024498345044,
+      "macro_recall": 0.4833858490488982,
+      "macro_f1": 0.48745881366662314,
+      "macro_f1_ci_95": [
+        0.4701136207712138,
+        0.5032398247095875
+      ],
+      "delta_macro_f1_vs_full": 0.0
+    },
+    {
+      "subset": "excluded_flagged (cos>=0.80)",
+      "threshold": 0.8,
+      "n": 2848,
+      "n_flagged": 25,
+      "accuracy": 0.4820926966292135,
+      "macro_precision": 0.4978367525419509,
+      "macro_recall": 0.48317553509170263,
+      "macro_f1": 0.48726820863003295,
+      "macro_f1_ci_95": [
+        0.46894535392955194,
+        0.5042237146111818
+      ],
+      "delta_macro_f1_vs_full": -0.00019060503659018568
+    },
+    {
+      "subset": "flagged_only (cos>=0.80)",
+      "threshold": 0.8,
+      "n": 25,
+      "n_flagged": 25,
+      "accuracy": 0.56,
+      "n_flagged_same_label_as_train_twin": 17,
+      "note": "too few reviews for macro metrics"
+    },
+    {
+      "subset": "excluded_flagged (cos>=0.90)",
+      "threshold": 0.9,
+      "n": 2855,
+      "n_flagged": 18,
+      "accuracy": 0.482661996497373,
+      "macro_precision": 0.49829963034657043,
+      "macro_recall": 0.4835340732299455,
+      "macro_f1": 0.48764034618895036,
+      "macro_f1_ci_95": [
+        0.47003113436739397,
+        0.5056346849555304
+      ],
+      "delta_macro_f1_vs_full": 0.00018153252232722128
+    },
+    {
+      "subset": "flagged_only (cos>=0.90)",
+      "threshold": 0.9,
+      "n": 18,
+      "n_flagged": 18,
+      "accuracy": 0.5,
+      "n_flagged_same_label_as_train_twin": 12,
+      "note": "too few reviews for macro metrics"
+    },
+    {
+      "subset": "excluded_flagged (cos>=0.95)",
+      "threshold": 0.95,
+      "n": 2859,
+      "n_flagged": 14,
+      "accuracy": 0.4830360265827212,
+      "macro_precision": 0.498528706163167,
+      "macro_recall": 0.483759903480928,
+      "macro_f1": 0.4878965280070716,
+      "macro_f1_ci_95": [
+        0.47028762748645236,
+        0.505785834623237
+      ],
+      "delta_macro_f1_vs_full": 0.0004377143404484807
+    },
+    {
+      "subset": "flagged_only (cos>=0.95)",
+      "threshold": 0.95,
+      "n": 14,
+      "n_flagged": 14,
+      "accuracy": 0.42857142857142855,
+      "n_flagged_same_label_as_train_twin": 8,
+      "note": "too few reviews for macro metrics"
+    }
+  ]
+}

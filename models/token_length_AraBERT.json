@@ -1,0 +1,21 @@
+{
+  "n_reviews": 10054,
+  "mean": 80.86721702804854,
+  "median": 43.0,
+  "p90": 180.70000000000073,
+  "p95": 273.0,
+  "p99": 614.4699999999993,
+  "max": 2748,
+  "truncated_pct_at": {
+    "128": 15.685299383330017,
+    "192": 9.13069425104436,
+    "256": 5.689277899343545,
+    "384": 2.635766858961607,
+    "512": 1.5615675353093297
+  },
+  "rule": "smallest candidate with <= 5.0% truncated",
+  "recommended_max_len": 384,
+  "model_max_length": 512,
+  "tokenizer": "aubmindlab/bert-base-arabertv02",
+  "max_len_used": 384
+}
