@@ -1,0 +1,35 @@
+{
+  "algorithm": "sha256",
+  "seed": 42,
+  "split": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2,
+    "stratified": true
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "source_file": {
+    "labr_all.csv": "2773034aa05b4923df55a6fbf4f1f77b1a8210bd64164e8297a46c68b78c2cd1",
+    "note": "source dataset, not redistributed in the package"
+  },
+  "files": {
+    "train.csv": "c774921a401fd7b275ee112f4ddfd2e81dcf4154ccb4af9fc0ef0c7be0235e2d",
+    "val.csv": "0e25781acbd72780dc1c93a80e053e55ebd7f542040196d455d8acc08bc0f665",
+    "test.csv": "f2bf14255b30cb60a3b7e4e530931d504568d3b56d563ebe9a8bc0d6fb682b74",
+    "split_manifest.csv": "f7f2cbe5e2f1cb2890ca00bfab52921805faefdf43f3642604f6dec4e5254d52",
+    "label_map.json": "7dd6fdaa65e071d5ca0711a095459a474d4f34e716512b2d429df278af22cfe9",
+    "removed_records.csv": "8860c0bb1fb669dfdf09b02f340c9145de56473bcf012147058cfdc73c462d57",
+    "near_duplicate_report.csv": "061b6506baddbc62f2d531d1cb69b0530aa73d81ba3233140482c9cdf7f19b05",
+    "near_duplicate_summary.csv": "d21021d96e5da0e0c7a24dced7a337acc3a4c8f46560054de0fea0d1caaa2d57",
+    "stopwords_ar.txt": "c23c780da2b865356c491c7c48c4f0026623ecf17e83982615f10103593684bc",
+    "preprocessing_config.json": "7fd9c9af34d021e6e2652418fb8aaf872081b2465efaa79ef23014bddc330d46"
+  }
+}
