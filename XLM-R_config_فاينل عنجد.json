@@ -1,0 +1,38 @@
+{
+  "model_name": "XLM-R",
+  "checkpoint": "xlm-roberta-base",
+  "num_labels": 5,
+  "labels": [
+    "1 star",
+    "2 stars",
+    "3 stars",
+    "4 stars",
+    "5 stars"
+  ],
+  "config": {
+    "checkpoint": "xlm-roberta-base",
+    "max_len": 384,
+    "learning_rate": 2e-05,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs_max": 5,
+    "best_epoch": 5,
+    "epochs_run": 5,
+    "weight_decay": 0.01,
+    "warmup_steps": 315,
+    "warmup_ratio": 0.0,
+    "seed": 42,
+    "early_stopping_patience": 2,
+    "fp16": true,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "f1",
+    "greater_is_better": true,
+    "save_total_limit": 1,
+    "logging_steps": 50,
+    "selection_metric": "validation macro F1",
+    "input_text": "column `text`, raw (no cleaning or normalization)"
+  },
+  "n_parameters": 278047493
+}
