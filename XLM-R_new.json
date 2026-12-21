@@ -1,0 +1,162 @@
+{
+  "schema_version": 2,
+  "model_name": "XLM-R",
+  "split": "test",
+  "n_samples": 2873,
+  "metrics": {
+    "accuracy": 0.4775495997215454,
+    "macro_precision": 0.48005410453742153,
+    "macro_recall": 0.47831167156182397,
+    "macro_f1": 0.47762887586503516,
+    "weighted_precision": 0.4789709641786862,
+    "weighted_recall": 0.4775495997215454,
+    "weighted_f1": 0.476712667845533,
+    "mae_stars": 0.719805081796032,
+    "within_1_star": 0.8597285067873304
+  },
+  "bootstrap_ci_95": {
+    "accuracy": [
+      0.4597894187260703,
+      0.49565784893839193
+    ],
+    "macro_f1": [
+      0.459882374541102,
+      0.49381152658379773
+    ],
+    "weighted_f1": [
+      0.45874502497045144,
+      0.4946661800729638
+    ],
+    "mae_stars": [
+      0.6916028541594152,
+      0.751836059867734
+    ],
+    "within_1_star": [
+      0.846849982596589,
+      0.8722589627567003
+    ]
+  },
+  "per_class": [
+    {
+      "label": 0,
+      "label_name": "1 star",
+      "precision": 0.6893787575150301,
+      "recall": 0.6099290780141844,
+      "f1": 0.6472248353715898,
+      "support": 564
+    },
+    {
+      "label": 1,
+      "label_name": "2 stars",
+      "precision": 0.4419889502762431,
+      "recall": 0.41739130434782606,
+      "f1": 0.42933810375670833,
+      "support": 575
+    },
+    {
+      "label": 2,
+      "label_name": "3 stars",
+      "precision": 0.3472949389179756,
+      "recall": 0.34429065743944637,
+      "f1": 0.3457862728062554,
+      "support": 578
+    },
+    {
+      "label": 3,
+      "label_name": "4 stars",
+      "precision": 0.3869257950530035,
+      "recall": 0.3775862068965517,
+      "f1": 0.3821989528795811,
+      "support": 580
+    },
+    {
+      "label": 4,
+      "label_name": "5 stars",
+      "precision": 0.5346820809248555,
+      "recall": 0.6423611111111112,
+      "f1": 0.583596214511041,
+      "support": 576
+    }
+  ],
+  "confusion_matrix": [
+    [
+      344,
+      145,
+      35,
+      19,
+      21
+    ],
+    [
+      94,
+      240,
+      143,
+      63,
+      35
+    ],
+    [
+      27,
+      124,
+      199,
+      144,
+      84
+    ],
+    [
+      15,
+      19,
+      145,
+      219,
+      182
+    ],
+    [
+      19,
+      15,
+      51,
+      121,
+      370
+    ]
+  ],
+  "model_size_mb": 1077.0,
+  "n_parameters": 278047493,
+  "train_seconds": 244.8,
+  "inference_ms_per_review": 0.958,
+  "notes": "xlm-roberta-base fine-tuned on original LABR text; best LR (2e-05) and epoch selected using validation macro F1",
+  "config": {
+    "checkpoint": "xlm-roberta-base",
+    "max_len": 384,
+    "learning_rate": 2e-05,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs_max": 5,
+    "best_epoch": 5,
+    "epochs_run": 5,
+    "weight_decay": 0.01,
+    "warmup_steps": 315,
+    "warmup_ratio": 0.0,
+    "seed": 42,
+    "early_stopping_patience": 2,
+    "fp16": true,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "f1",
+    "greater_is_better": true,
+    "save_total_limit": 1,
+    "logging_steps": 50,
+    "selection_metric": "validation macro F1",
+    "input_text": "column `text`, raw (no cleaning or normalization)"
+  },
+  "val_metrics": {
+    "loss": 1.2804261445999146,
+    "accuracy": 0.485,
+    "precision": 0.4911,
+    "recall": 0.4856,
+    "f1": 0.4861,
+    "weighted_f1": 0.4853
+  },
+  "data_checksums": {
+    "train.csv": "c774921a401fd7b275ee112f4ddfd2e81dcf4154ccb4af9fc0ef0c7be0235e2d",
+    "val.csv": "0e25781acbd72780dc1c93a80e053e55ebd7f542040196d455d8acc08bc0f665",
+    "test.csv": "f2bf14255b30cb60a3b7e4e530931d504568d3b56d563ebe9a8bc0d6fb682b74"
+  },
+  "near_duplicate_sensitivity": "PENDING: analysis/near_duplicate_flags.csv not found"
+}
