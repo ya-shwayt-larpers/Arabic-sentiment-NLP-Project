@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "model_name": "DistilBERT",
+  "split": "test",
+  "n_samples": 2873,
+  "metrics": {
+    "accuracy": 0.41802993386703796,
+    "macro_precision": 0.4181957346974249,
+    "macro_recall": 0.41874138090927787,
+    "macro_f1": 0.4165660014837149,
+    "weighted_precision": 0.4173079613355257,
+    "weighted_recall": 0.41802993386703796,
+    "weighted_f1": 0.4157632183242614,
+    "mae_stars": 0.8861816916115559,
+    "within_1_star": 0.7876783849634529
+  },
+  "bootstrap_ci_95": {
+    "accuracy": [
+      0.39958231813435435,
+      0.4343978419770275
+    ],
+    "macro_f1": [
+      0.39829506758382593,
+      0.4326966179774128
+    ],
+    "weighted_f1": [
+      0.397710672578965,
+      0.4325942863076155
+    ],
+    "mae_stars": [
+      0.8524103724329969,
+      0.9234336930038287
+    ],
+    "within_1_star": [
+      0.7716672467803689,
+      0.8026453184824226
+    ]
+  },
+  "per_class": [
+    {
+      "label": 0,
+      "label_name": "1 star",
+      "precision": 0.5870841487279843,
+      "recall": 0.5319148936170213,
+      "f1": 0.5581395348837209,
+      "support": 564
+    },
+    {
+      "label": 1,
+      "label_name": "2 stars",
+      "precision": 0.3830935251798561,
+      "recall": 0.37043478260869567,
+      "f1": 0.37665782493368705,
+      "support": 575
+    },
+    {
+      "label": 2,
+      "label_name": "3 stars",
+      "precision": 0.3153724247226624,
+      "recall": 0.34429065743944637,
+      "f1": 0.3291976840363937,
+      "support": 578
+    },
+    {
+      "label": 3,
+      "label_name": "4 stars",
+      "precision": 0.3298538622129436,
+      "recall": 0.27241379310344827,
+      "f1": 0.29839471199244566,
+      "support": 580
+    },
+    {
+      "label": 4,
+      "label_name": "5 stars",
+      "precision": 0.4755747126436782,
+      "recall": 0.5746527777777778,
+      "f1": 0.5204402515723271,
+      "support": 576
+    }
+  ],
+  "confusion_matrix": [
+    [
+      300,
+      136,
+      66,
+      25,
+      37
+    ],
+    [
+      107,
+      213,
+      136,
+      69,
+      50
+    ],
+    [
+      37,
+      130,
+      199,
+      107,
+      105
+    ],
+    [
+      35,
+      61,
+      153,
+      158,
+      173
+    ],
+    [
+      32,
+      16,
+      77,
+      120,
+      331
+    ]
+  ],
+  "model_size_mb": 545.2,
+  "n_parameters": 135328517,
+  "train_seconds": 1018.3,
+  "inference_ms_per_review": 3.1,
+  "notes": "distilbert-base-multilingual-cased fine-tuned on original LABR text with the team settings; best epoch selected using validation macro F1",
+  "config": {
+    "checkpoint": "distilbert-base-multilingual-cased",
+    "max_len": 384,
+    "learning_rate": 1e-05,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs_max": 5,
+    "best_epoch": 5,
+    "weight_decay": 0.01,
+    "warmup_steps": 315,
+    "seed": 42,
+    "selection_metric": "validation macro F1",
+    "epochs_run": 5,
+    "warmup_ratio": 0.0,
+    "early_stopping_patience": 2,
+    "optimizer": "adamw_torch_fused",
+    "lr_scheduler": "linear",
+    "max_grad_norm": 1.0,
+    "fp16": true,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "f1",
+    "greater_is_better": true,
+    "save_total_limit": 1,
+    "logging_steps": 50,
+    "input_text": "column `text`, raw (no cleaning or normalization)"
+  },
+  "val_metrics": {
+    "loss": 1.3229624032974243,
+    "accuracy": 0.4342379958246347,
+    "precision": 0.43860711286705867,
+    "recall": 0.4347133294717338,
+    "f1": 0.43574203507910925,
+    "weighted_f1": 0.4351210450198876,
+    "runtime": 4.3394,
+    "samples_per_second": 331.153,
+    "steps_per_second": 10.37,
+    "epoch": 5.0
+  },
+  "data_checksums": {
+    "train.csv": "c774921a401fd7b275ee112f4ddfd2e81dcf4154ccb4af9fc0ef0c7be0235e2d",
+    "val.csv": "0e25781acbd72780dc1c93a80e053e55ebd7f542040196d455d8acc08bc0f665",
+    "test.csv": "f2bf14255b30cb60a3b7e4e530931d504568d3b56d563ebe9a8bc0d6fb682b74"
+  },
+  "extras": {
+    "head_only_extra_val": {
+      "accuracy": 0.3041,
+      "macro_f1": 0.3011
+    }
+  }
+}
