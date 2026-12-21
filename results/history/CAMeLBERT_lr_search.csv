@@ -1,0 +1,4 @@
+learning_rate,val_f1_macro,val_accuracy,best_epoch,epochs_run,train_time_sec
+1e-05,0.5112,0.5094,5,5,200.4
+2e-05,0.5099,0.5087,4,5,199.8
+3e-05,0.4954,0.4906,3,5,199.2
